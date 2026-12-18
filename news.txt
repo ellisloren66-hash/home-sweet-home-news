@@ -1,5 +1,6 @@
 DATE|Friday 18 December 2026
 S|1|Welcome to Home Sweet Home News|Your new daily paper. Fresh headlines arrive every morning.
-WEATHER|London|Today: cosy and calm|Tomorrow: check the window!
+AREA|0|UK|London
+W|0|Today: cosy and calm|Tomorrow: check the window!
 FACT|Hedgehogs were once called hedgepigs.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.

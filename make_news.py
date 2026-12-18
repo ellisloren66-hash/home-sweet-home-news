@@ -13,8 +13,21 @@ FEEDS = {
     "arts":    "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
     "tech":    "https://feeds.bbci.co.uk/news/technology/rss.xml",
 }
-# Weather for the "Around the Country" page - change these to your own town if you like
-PLACE, LAT, LON = "London", 51.5072, -0.1276
+# Parts of the world people can tap on the news map in the world (id, name, BBC feed, weather city, lat, lon).
+# The ids must match the map buttons in Unity (0-9).
+W = "https://feeds.bbci.co.uk/news/world/"
+REGIONS = [
+    (0, "UK",             "https://feeds.bbci.co.uk/news/uk/rss.xml", "London",      51.5072,  -0.1276),
+    (1, "Europe",         W + "europe/rss.xml",                       "Paris",       48.8566,   2.3522),
+    (2, "USA",            W + "us_and_canada/rss.xml",                "New York",    40.7128, -74.0060),
+    (3, "Canada",         W + "us_and_canada/rss.xml",                "Toronto",     43.6532, -79.3832),
+    (4, "Latin America",  W + "latin_america/rss.xml",                "Mexico City", 19.4326, -99.1332),
+    (5, "Africa",         W + "africa/rss.xml",                       "Nairobi",     -1.2921,  36.8219),
+    (6, "Middle East",    W + "middle_east/rss.xml",                  "Dubai",       25.2048,  55.2708),
+    (7, "India",          W + "asia/india/rss.xml",                   "Delhi",       28.6139,  77.2090),
+    (8, "East Asia",      W + "asia/rss.xml",                         "Tokyo",       35.6762, 139.6503),
+    (9, "Australia & NZ", W + "australia/rss.xml",                    "Sydney",     -33.8688, 151.2093),
+]
 
 # Family home: leave out the upsetting stories
 AVOID = re.compile(r"\b(kill|killed|killing|murder|dead|death|deaths|dies|died|die|war|attack|attacks|abuse|abused|stab|stabbed|stabbing|shoot|shot|shooting|"
@@ -74,7 +87,7 @@ def fetch(url):
 def stories(key, n, seen):
     out = []
     try:
-        root = ET.fromstring(fetch(FEEDS[key]))
+        root = ET.fromstring(fetch(FEEDS.get(key, key)))
     except Exception as e:
         print("feed failed", key, e); return out
     for it in root.iter("item"):
@@ -85,10 +98,10 @@ def stories(key, n, seen):
         if len(out) >= n: break
     return out
 
-def weather():
+def weather(LAT, LON):
     try:
         url = (f"https://api.open-meteo.com/v1/forecast?latitude={LAT}&longitude={LON}"
-               "&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Europe%2FLondon&forecast_days=2")
+               "&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=2")
         d = json.loads(fetch(url))["daily"]
         def day(i, name):
             return f"{name}: {WMO.get(d['weathercode'][i], 'Mixed')}, {round(d['temperature_2m_max'][i])}C / {round(d['temperature_2m_min'][i])}C"
@@ -100,12 +113,17 @@ def main():
     now = datetime.datetime.now(ZoneInfo("Europe/London"))
     seen, lines = set(), []
     lines.append("DATE|" + now.strftime("%A %d %B %Y").replace(" 0", " "))
-    for page, picks in ((1, [("uk", 3)]), (2, [("england", 3)]), (3, [("sport", 4)]), (4, [("arts", 2), ("science", 1), ("tech", 1)])):
+    for page, picks in ((1, [("uk", 3)]), (2, []), (3, [("sport", 4)]), (4, [("arts", 2), ("science", 1), ("tech", 1)])):
         for key, n in picks:
             for t, d in stories(key, n, seen):
                 lines.append(f"S|{page}|{t}|{d}")
-    today, tomorrow = weather()
-    lines.append(f"WEATHER|{PLACE}|{today}|{tomorrow}")
+    # your area (page 2): 3 local stories + weather for each area on the map
+    for rid, name, feed, town, lat, lon in REGIONS:
+        lines.append(f"AREA|{rid}|{name}|{town}")
+        for t, d in stories(feed, 3, set(seen)):
+            lines.append(f"R|{rid}|{t}|{d}")
+        today, tomorrow = weather(lat, lon)
+        lines.append(f"W|{rid}|{today}|{tomorrow}")
     lines.append("FACT|" + FACTS[now.timetuple().tm_yday % len(FACTS)])
     lines.append("CREDIT|Headlines from BBC News. Weather from Open-Meteo.")
     with open("news.txt", "w", encoding="utf-8") as f:
