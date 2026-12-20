@@ -74,6 +74,9 @@ WMO = {0: "Clear and sunny", 1: "Mostly sunny", 2: "Partly cloudy", 3: "Cloudy",
        71: "Light snow", 73: "Snow", 75: "Heavy snow", 77: "Snow grains", 80: "Light showers", 81: "Showers",
        82: "Heavy showers", 85: "Snow showers", 86: "Heavy snow showers", 95: "Thunderstorms", 96: "Thunderstorms", 99: "Thunderstorms"}
 
+# not news: adverts, promos and partner columns
+PROMO = re.compile(r"\b(horoscope|astrology|sponsored|partner|subscribe|newsletter|deal|deals|discount|giveaway|podcast|quiz)\b", re.I)
+
 def clean(s):
     s = html.unescape(s or "")
     s = re.sub(r"<[^>]+>", "", s)
@@ -90,9 +93,10 @@ def stories(key, n, seen):
         root = ET.fromstring(fetch(FEEDS.get(key, key)))
     except Exception as e:
         print("feed failed", key, e); return out
+    print("feed ok", key)
     for it in root.iter("item"):
         t, d = clean(it.findtext("title")), clean(it.findtext("description"))
-        if not t or t.lower() in seen or AVOID.search(t + " " + d): continue
+        if not t or t.lower() in seen or AVOID.search(t + " " + d) or PROMO.search(t + " " + d): continue
         if len(d) > 170: d = d[:167].rsplit(" ", 1)[0] + "..."
         seen.add(t.lower()); out.append((t, d))
         if len(out) >= n: break
