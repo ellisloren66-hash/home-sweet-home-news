@@ -1,6 +1,64 @@
-DATE|Friday 18 December 2026
-S|1|Welcome to Home Sweet Home News|Your new daily paper. Fresh headlines arrive every morning.
+DATE|Sunday 20 December 2026
+S|1|Briefings against King over Lords plan must stop, says No 10|The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
+S|1|King's Christmas message to come from Highgrove for first time|The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.
+S|1|Strictly Come Dancing crowns its latest winner|The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
+S|3|Man Utd's January signings need 'mentality for a relegation battle'|Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.
+S|3|New Zealand declare to set up thrilling finish v Australia|New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.
+S|3|Pochettino was once his 'protection', now Arteta is the benchmark|Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?
+S|3|Why Real Madrid are thriving in Europe but stumbling in La Liga|Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.
+S|4|Chinese premiere of Dune: Part Three cancelled|Cinemas in several Chinese cities have also pulled advance screenings.
+S|4|Can the Avengers assemble more job opportunities in the UK's film industry?|There are hopes this year's blockbuster productions could mean more jobs in film for young people.
+S|4|Discovering birdsong's secret language during my painful year|BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
+S|4|I asked an AI bot to make my phone calls. Here's what happened|AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
 AREA|0|UK|London
-W|0|Today: cosy and calm|Tomorrow: check the window!
-FACT|Hedgehogs were once called hedgepigs.
+R|0|When is the 2026 winter solstice, and what does it mean?|This year the winter solstice occurs on 21 December - but what does it mean?
+R|0|West End star Kerry Ellis 'unnerved' after hotel staff entered room|Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.
+R|0|Nandy's business class flights to World Cup cost £25,000, BBC learns|The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
+W|0|Today: Drizzle, 9C / 7C|Tomorrow: Heavy drizzle, 8C / 6C
+AREA|1|Europe|Paris
+R|1|Romania accuses Russia of attacking three cargo ships in Nato country's waters|Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+R|1|German states back commission to assess possible ban on far-right AfD|Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
+R|1|Churchill's last surviving female spy tells how she smuggled secrets past the Nazis|Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
+W|1|Today: Light showers, 10C / 8C|Tomorrow: Light showers, 10C / 7C
+AREA|2|USA|New York
+R|2|Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel|The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
+R|2|US fans enjoy 'Dunesday' as blockbuster films released on same day|The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
+R|2|Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down|Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next...
+W|2|Today: Cloudy, 6C / -2C|Tomorrow: Cloudy, 9C / 0C
+AREA|3|Canada|Toronto
+R|3|Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel|The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
+R|3|US fans enjoy 'Dunesday' as blockbuster films released on same day|The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
+R|3|Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down|Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next...
+W|3|Today: Light drizzle, 7C / 1C|Tomorrow: Light rain, 4C / 0C
+AREA|4|Latin America|Mexico City
+R|4|Anglo American copper mine in Chile ordered to suspend operations after spill|Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
+R|4|Cuba says it is releasing more than 700 prisoners ahead of Christmas|Only a handful are reported by opposition media to have so far been released, including some political prisoners.
+R|4|Venezuela pardons more than 1,000 people detained over political protests|More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.
+W|4|Today: Cloudy, 22C / 10C|Tomorrow: Cloudy, 22C / 11C
+AREA|5|Africa|Nairobi
+R|5|Hiking boom draws more Kenyans to the mountains despite safety concerns|As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
+R|5|Fresh talks on future of Chagos Islands set for new year|Officials from the UK and Mauritius met this week as they seek to find a "diplomatic solution".
+R|5|Young Africans hired to play video games for Chinese players|Delta Force players in China pay young African gamers to play the boring bits of the game.
+W|5|Today: Light drizzle, 26C / 16C|Tomorrow: Light drizzle, 26C / 16C
+AREA|6|Middle East|Dubai
+R|6|Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel|The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
+R|6|UN peacekeepers to phase out Lebanon withdrawal over next year|The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the...
+R|6|Israel's new government condemned for advancing plans for 3,000 settler homes|Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is "committed to strengthening settlements”.
+W|6|Today: Clear and sunny, 22C / 20C|Tomorrow: Clear and sunny, 23C / 18C
+AREA|7|India|Delhi
+R|7|India and EU sign 'mother of all deals' as Trump reshapes global trade|India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.
+R|7|Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?|Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.
+R|7|Big-money signings are sustainable, says CEO - what's going on at PSL?|The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.
+W|7|Today: Cloudy, 21C / 10C|Tomorrow: Cloudy, 23C / 11C
+AREA|8|East Asia|Tokyo
+R|8|I make unsettling, spiky outfits out of the tools I used as a child labourer|Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.
+R|8|A little boy's thank you letter takes this Indian film to Oscars|The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.
+R|8|Japan approves major defence spending boost in response to 'strong sense of crisis'|The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
+W|8|Today: Rain, 6C / 1C|Tomorrow: Heavy drizzle, 5C / 1C
+AREA|9|Australia & NZ|Sydney
+R|9|Sydney to host William's environmental Earthshot Prize in 2027|The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
+R|9|Former fighter pilot extradited from Australia to face charges in US|The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.
+R|9|Falling ceiling panel at G20 interrupts Australia prime minister's press conference|The ceiling panel came loose during an event on Tuesday hosted by Prime Minister Anthony Albanese at Trump National Doral Miami.
+W|9|Today: Light drizzle, 23C / 16C|Tomorrow: Clear and sunny, 25C / 16C
+FACT|Pineapples take about two years to grow.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.

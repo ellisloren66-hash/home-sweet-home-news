@@ -110,7 +110,10 @@ def weather(LAT, LON):
         print("weather failed", e); return "Today: have a lovely day", "Tomorrow: check the window!"
 
 def main():
-    now = datetime.datetime.now(ZoneInfo("Europe/London"))
+    try:
+        now = datetime.datetime.now(ZoneInfo("Europe/London"))
+    except Exception:
+        now = datetime.datetime.now(datetime.timezone.utc)   # Windows without time-zone data
     seen, lines = set(), []
     lines.append("DATE|" + now.strftime("%A %d %B %Y").replace(" 0", " "))
     for page, picks in ((1, [("uk", 3)]), (2, []), (3, [("sport", 4)]), (4, [("arts", 2), ("science", 1), ("tech", 1)])):
