@@ -102,13 +102,15 @@ def stories(key, n, seen):
         if len(out) >= n: break
     return out
 
-def weather(LAT, LON):
+def weather(LAT, LON, fahrenheit=False):
     try:
         url = (f"https://api.open-meteo.com/v1/forecast?latitude={LAT}&longitude={LON}"
-               "&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=2")
+               "&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=2"
+               + ("&temperature_unit=fahrenheit" if fahrenheit else ""))
         d = json.loads(fetch(url))["daily"]
         def day(i, name):
-            return f"{name}: {WMO.get(d['weathercode'][i], 'Mixed')}, {round(d['temperature_2m_max'][i])}C / {round(d['temperature_2m_min'][i])}C"
+            u = "F" if fahrenheit else "C"
+            return f"{name}: {WMO.get(d['weathercode'][i], 'Mixed')}, {round(d['temperature_2m_max'][i])}{u} / {round(d['temperature_2m_min'][i])}{u}"
         return day(0, "Today"), day(1, "Tomorrow")
     except Exception as e:
         print("weather failed", e); return "Today: have a lovely day", "Tomorrow: check the window!"
@@ -205,7 +207,7 @@ def main():
         lines.append(f"AREA|{rid}|{name}|{town}")
         for t, d in stories(feed, 3, set(seen)):
             lines.append(f"R|{rid}|{t}|{d}")
-        today, tomorrow = weather(lat, lon)
+        today, tomorrow = weather(lat, lon, fahrenheit=(name == "USA"))   # the USA reads its weather in Fahrenheit
         lines.append(f"W|{rid}|{today}|{tomorrow}")
     funny = []
     for feed in FUNNY_FEEDS:

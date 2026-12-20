@@ -5,26 +5,26 @@ S|1|Strictly Come Dancing crowns its latest winner|The three remaining couples t
 S|3|Man Utd's January signings need 'mentality for a relegation battle'|Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.
 S|3|New Zealand declare to set up thrilling finish v Australia|New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.
 S|3|Why Real Madrid are thriving in Europe but stumbling in La Liga|Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.
-S|3|Pochettino was once his 'protection', now Arteta is the benchmark|Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?
+S|3|'Get me Foster' - Cacace targets unification bout|After defending his title against Nick Ball, WBA super-featherweight champion Anthony Cacace expresses his desire to face WBA, WBO and IBF holder O'Shaquie Foster for...
 S|4|Chinese premiere of Dune: Part Three cancelled|Cinemas in several Chinese cities have also pulled advance screenings.
 S|4|Can the Avengers assemble more job opportunities in the UK's film industry?|There are hopes this year's blockbuster productions could mean more jobs in film for young people.
 S|4|Discovering birdsong's secret language during my painful year|BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.
 S|4|I asked an AI bot to make my phone calls. Here's what happened|AI bots are making phone calls on behalf of humans in their millions - but there's a warning.
 AREA|0|UK|London
-R|0|When is the 2026 winter solstice, and what does it mean?|This year the winter solstice occurs on 21 December - but what does it mean?
+R|0|Maldives says it has documents showing historic claim to Chagos Islands|Its government releases documents dating back to the 16th Century it says support the historic claim.
 R|0|West End star Kerry Ellis 'unnerved' after hotel staff entered room|Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.
-R|0|Nandy's business class flights to World Cup cost £25,000, BBC learns|The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.
+R|0|Rare and deadly 'butcher bird' causes a stir on nature reserve|The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.
 W|0|Today: Drizzle, 9C / 7C|Tomorrow: Heavy drizzle, 8C / 6C
 AREA|1|Europe|Paris
 R|1|Romania accuses Russia of attacking three cargo ships in Nato country's waters|Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 R|1|German states back commission to assess possible ban on far-right AfD|Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
 R|1|Churchill's last surviving female spy tells how she smuggled secrets past the Nazis|Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
-W|1|Today: Light showers, 10C / 8C|Tomorrow: Light showers, 9C / 7C
+W|1|Today: Light showers, 10C / 8C|Tomorrow: Light showers, 10C / 7C
 AREA|2|USA|New York
 R|2|Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel|The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
 R|2|US fans enjoy 'Dunesday' as blockbuster films released on same day|The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
 R|2|Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down|Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next...
-W|2|Today: Cloudy, 5C / -2C|Tomorrow: Cloudy, 9C / 0C
+W|2|Today: Cloudy, 42F / 29F|Tomorrow: Cloudy, 49F / 32F
 AREA|3|Canada|Toronto
 R|3|Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel|The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
 R|3|US fans enjoy 'Dunesday' as blockbuster films released on same day|The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.
