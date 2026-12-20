@@ -109,6 +109,61 @@ def weather(LAT, LON):
     except Exception as e:
         print("weather failed", e); return "Today: have a lovely day", "Tomorrow: check the window!"
 
+# Funny news (page 2): odd, light-hearted real stories. Same family filter as everything else.
+FUNNY_FEEDS = ["https://rss.upi.com/news/odd_news.rss"]
+
+# Joke of the day (page 2) - clean family jokes, a different one each day.
+JOKES = [
+    "Why did the scarecrow win an award? He was outstanding in his field.",
+    "What do you call a snowman with a six-pack? An abdominal snowman.",
+    "Why don't eggs tell jokes? They'd crack each other up.",
+    "What do you call a fake noodle? An impasta.",
+    "Why did the bicycle fall over? It was two-tyred.",
+    "What do you call a bear with no teeth? A gummy bear.",
+    "Why can't you trust stairs? They're always up to something.",
+    "What did the ocean say to the beach? Nothing - it just waved.",
+    "Why did the cookie go to the doctor? It was feeling crummy.",
+    "What do you call cheese that isn't yours? Nacho cheese.",
+    "How does a penguin build its house? Igloos it together.",
+    "Why did the maths book look sad? It had too many problems.",
+    "What do you get when you cross a snowman and a vampire? Frostbite.",
+    "Why are ghosts bad at lying? You can see right through them.",
+    "What did one wall say to the other? I'll meet you at the corner.",
+    "Why did the golfer bring two pairs of trousers? In case he got a hole in one.",
+    "What do you call a sleeping dinosaur? A dino-snore.",
+    "Why did the tomato blush? It saw the salad dressing.",
+    "What's orange and sounds like a parrot? A carrot.",
+    "Why do cows wear bells? Because their horns don't work.",
+    "What do you call a dog magician? A labracadabrador.",
+    "Why was the broom late? It over-swept.",
+    "What did the grape do when it got stepped on? It let out a little wine.",
+    "Why don't skeletons fight each other? They don't have the guts.",
+    "What do you call a fish wearing a bowtie? Sofishticated.",
+    "How do you organise a space party? You planet.",
+    "Why did the teddy bear say no to pudding? He was stuffed.",
+    "What do elves learn at school? The elf-abet.",
+    "Why was the calendar so popular? It had a lot of dates.",
+    "What's brown and sticky? A stick.",
+    "Why did the computer go to the doctor? It had a virus.",
+    "What do you call a cow with no legs? Ground beef.",
+    "Why did the banana go to the doctor? It wasn't peeling well.",
+    "What's a snowman's favourite breakfast? Frosted flakes.",
+    "Why did the kid bring a ladder to school? To go to high school.",
+    "What did the left eye say to the right eye? Between us, something smells.",
+    "Why do bees have sticky hair? Because they use honeycombs.",
+    "What do you call a pig that does karate? A pork chop.",
+    "Why can't a nose be 12 inches long? Because then it would be a foot.",
+    "What did the big flower say to the little flower? Hi, bud!",
+    "Why was the music teacher locked out? The keys were on the piano.",
+    "What do you call an alligator in a vest? An investigator.",
+    "Why do seagulls fly over the sea? Because if they flew over the bay they'd be bagels.",
+    "What has ears but can't hear? A cornfield.",
+    "Why did the lamp go to school? To get brighter.",
+    "What do you call a reindeer with no eyes? No idea.",
+    "Why did the sofa go to the gym? To work on its cushions.",
+    "What do clouds wear under their clothes? Thunderwear.",
+]
+
 # Daily horoscopes (page 2) - just for fun, friendly and family-safe, made fresh each day.
 SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
 H_START = ["A friendly face brings good news", "Today is perfect for a cosy catch-up", "Your kind words make someone's day",
@@ -148,6 +203,10 @@ def main():
             lines.append(f"R|{rid}|{t}|{d}")
         today, tomorrow = weather(lat, lon)
         lines.append(f"W|{rid}|{today}|{tomorrow}")
+    for feed in FUNNY_FEEDS:
+        for t, d in stories(feed, 2, seen):
+            lines.append(f"FUNNY|{t}|{d}")
+    lines.append("JOKE|" + JOKES[now.timetuple().tm_yday % len(JOKES)])
     for sign, text in horoscopes(now.strftime("%Y-%m-%d")):
         lines.append(f"HORO|{sign}|{text}")
     lines.append("FACT|" + FACTS[now.timetuple().tm_yday % len(FACTS)])

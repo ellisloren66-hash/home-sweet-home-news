@@ -60,6 +60,7 @@ R|9|Sydney to host William's environmental Earthshot Prize in 2027|The Prince of
 R|9|Former fighter pilot extradited from Australia to face charges in US|The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.
 R|9|Falling ceiling panel at G20 interrupts Australia prime minister's press conference|The ceiling panel came loose during an event on Tuesday hosted by Prime Minister Anthony Albanese at Trump National Doral Miami.
 W|9|Today: Clear and sunny, 25C / 16C|Tomorrow: Partly cloudy, 27C / 17C
+JOKE|What's orange and sounds like a parrot? A carrot.
 HORO|Aries|It's a great day to try something new - music lifts your mood. Lucky colour: white.
 HORO|Taurus|Take things slowly and enjoy a warm drink - plan something fun for the weekend. Lucky colour: silver.
 HORO|Gemini|Take things slowly and enjoy a warm drink - treat yourself to something sweet. Lucky colour: pink.
