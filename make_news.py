@@ -109,6 +109,27 @@ def weather(LAT, LON):
     except Exception as e:
         print("weather failed", e); return "Today: have a lovely day", "Tomorrow: check the window!"
 
+# Daily horoscopes (page 2) - just for fun, friendly and family-safe, made fresh each day.
+SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
+H_START = ["A friendly face brings good news", "Today is perfect for a cosy catch-up", "Your kind words make someone's day",
+           "A small surprise is on its way", "Take things slowly and enjoy a warm drink", "A creative idea sparks",
+           "Someone notices how helpful you are", "Good luck follows a smile today", "An old friend may get in touch",
+           "It's a great day to try something new", "Patience pays off this week", "Laughter is on the cards",
+           "A tidy-up leaves you feeling lighter", "Your sense of humour wins the day", "A quiet moment brings a big idea",
+           "Sharing a meal brings everyone closer"]
+H_END = ["say yes to the invite.", "treat yourself to something sweet.", "the evening looks especially bright.", "trust your instincts.",
+         "share it with the people you love.", "a short walk will clear your head.", "keep your plans simple.", "music lifts your mood.",
+         "a cup of hot chocolate helps.", "plan something fun for the weekend.", "listen before you decide.", "a game night is a winner."]
+COLOURS = ["blue", "green", "gold", "red", "silver", "purple", "orange", "pink", "teal", "white"]
+
+def horoscopes(day):
+    import random
+    out = []
+    for sign in SIGNS:
+        r = random.Random(f"{day}-{sign}")
+        out.append((sign, f"{r.choice(H_START)} - {r.choice(H_END)} Lucky colour: {r.choice(COLOURS)}."))
+    return out
+
 def main():
     try:
         now = datetime.datetime.now(ZoneInfo("Europe/London"))
@@ -127,6 +148,8 @@ def main():
             lines.append(f"R|{rid}|{t}|{d}")
         today, tomorrow = weather(lat, lon)
         lines.append(f"W|{rid}|{today}|{tomorrow}")
+    for sign, text in horoscopes(now.strftime("%Y-%m-%d")):
+        lines.append(f"HORO|{sign}|{text}")
     lines.append("FACT|" + FACTS[now.timetuple().tm_yday % len(FACTS)])
     lines.append("CREDIT|Headlines from BBC News. Weather from Open-Meteo.")
     with open("news.txt", "w", encoding="utf-8") as f:
