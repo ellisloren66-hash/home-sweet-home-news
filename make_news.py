@@ -4,7 +4,7 @@ Headlines from BBC News RSS feeds; weather from Open-Meteo (no key needed)."""
 import urllib.request, xml.etree.ElementTree as ET, json, datetime, re, html
 from zoneinfo import ZoneInfo
 
-UA = {"User-Agent": "Mozilla/5.0 (compatible; HomeSweetHomeNews/1.0; VRChat world newspaper)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; HomeSweetHomeNews/1.0)"}
 FEEDS = {
     "uk":      "https://feeds.bbci.co.uk/news/uk/rss.xml",
     "england": "https://feeds.bbci.co.uk/news/england/rss.xml",
