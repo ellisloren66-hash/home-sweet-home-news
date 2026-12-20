@@ -4,7 +4,7 @@ Headlines from BBC News RSS feeds; weather from Open-Meteo (no key needed)."""
 import urllib.request, xml.etree.ElementTree as ET, json, datetime, re, html
 from zoneinfo import ZoneInfo
 
-UA = {"User-Agent": "HomeSweetHomeNews/1.0 (VRChat world newspaper)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; HomeSweetHomeNews/1.0; VRChat world newspaper)"}
 FEEDS = {
     "uk":      "https://feeds.bbci.co.uk/news/uk/rss.xml",
     "england": "https://feeds.bbci.co.uk/news/england/rss.xml",
@@ -110,7 +110,7 @@ def weather(LAT, LON):
         print("weather failed", e); return "Today: have a lovely day", "Tomorrow: check the window!"
 
 # Funny news (page 2): odd, light-hearted real stories. Same family filter as everything else.
-FUNNY_FEEDS = ["https://rss.upi.com/news/odd_news.rss"]
+FUNNY_FEEDS = ["https://rss.upi.com/news/odd_news.rss", "https://www.goodnewsnetwork.org/feed/"]   # odd news first, uplifting news if that fails
 
 # Joke of the day (page 2) - clean family jokes, a different one each day.
 JOKES = [
@@ -203,9 +203,12 @@ def main():
             lines.append(f"R|{rid}|{t}|{d}")
         today, tomorrow = weather(lat, lon)
         lines.append(f"W|{rid}|{today}|{tomorrow}")
+    funny = []
     for feed in FUNNY_FEEDS:
-        for t, d in stories(feed, 2, seen):
-            lines.append(f"FUNNY|{t}|{d}")
+        if len(funny) < 2:
+            funny += stories(feed, 2 - len(funny), seen)
+    for t, d in funny:
+        lines.append(f"FUNNY|{t}|{d}")
     lines.append("JOKE|" + JOKES[now.timetuple().tm_yday % len(JOKES)])
     for sign, text in horoscopes(now.strftime("%Y-%m-%d")):
         lines.append(f"HORO|{sign}|{text}")
