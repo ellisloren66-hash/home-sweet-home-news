@@ -170,6 +170,40 @@ JOKES = [
     "What do clouds wear under their clothes? Thunderwear.",
 ]
 
+# Grown-up jokes (cheeky but clean - kids visit too). Family and grown-up jokes take turns each day.
+ADULT_JOKES = [
+    "I told my wife she was drawing her eyebrows too high. She looked surprised.",
+    "My diet plan: if you can't see the biscuits, they don't count. I've hidden them in my mouth.",
+    "I'm on a seafood diet. I see food and I eat it.",
+    "Monday is a terrible way to spend one-seventh of your life.",
+    "My bank sent me a letter saying I'm overdrawn. I told them so are my nerves.",
+    "I've reached the age where my back goes out more than I do.",
+    "My wife says I never listen to her. At least, I think that's what she said.",
+    "Coffee: because adulting is hard and naps are frowned upon at work.",
+    "I finally got eight hours of sleep. It took me three days, but I did it.",
+    "My mother-in-law fell down a wishing well. I didn't know they actually worked.",
+    "I don't need a hair stylist. My pillow gives me a new style every morning.",
+    "My bed is a magical place where I suddenly remember everything I forgot to do.",
+    "Wine is just fancy grape juice for grown-ups who have had a day.",
+    "I went to the gym once. Never again - too many people sweating on the biscuits.",
+    "My husband and I laugh about how competitive we are. But I laugh more.",
+    "I'm not saying I'm old, but my birthday cake is now a fire hazard.",
+    "They say money talks. Mine just waves goodbye.",
+    "I asked my boss for a raise. He said, 'Sure - stand up.'",
+    "My wallet is like an onion. Opening it makes me cry.",
+    "The best part of a work meeting is when it gets cancelled.",
+    "I'm reading a book about anti-gravity. I can't put it down.",
+    "I used to be indecisive. Now I'm not so sure.",
+    "Marriage is just texting each other 'Do we need anything from the shop?' until one of you dies.",
+    "I'm great at multitasking. I can waste time, be unproductive and procrastinate all at once.",
+    "Running late is my cardio.",
+    "My fitness tracker says I'm mostly sleeping. Finally, something I'm good at.",
+    "I told the doctor I broke my arm in two places. He told me to stop going to those places.",
+    "The early bird can have the worm. I'll have a lie-in and a bacon sandwich.",
+    "My plants and I have one thing in common: we both need more sunlight and less drama.",
+    "Nothing says 'I'm an adult' like getting excited about a new sponge.",
+]
+
 # Daily horoscopes (page 2) - just for fun, friendly and family-safe, made fresh each day.
 SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
 H_START = ["A friendly face brings good news", "Today is perfect for a cosy catch-up", "Your kind words make someone's day",
@@ -215,7 +249,9 @@ def main():
             funny += stories(feed, 2 - len(funny), seen)
     for t, d in funny:
         lines.append(f"FUNNY|{t}|{d}")
-    lines.append("JOKE|" + JOKES[now.timetuple().tm_yday % len(JOKES)])
+    day = now.timetuple().tm_yday
+    if day % 2 == 0: lines.append("JOKE|" + JOKES[(day // 2) % len(JOKES)])           # family joke
+    else: lines.append("JOKE|" + ADULT_JOKES[(day // 2) % len(ADULT_JOKES)])           # grown-up joke
     for sign, text in horoscopes(now.strftime("%Y-%m-%d")):
         lines.append(f"HORO|{sign}|{text}")
     lines.append("FACT|" + FACTS[now.timetuple().tm_yday % len(FACTS)])
