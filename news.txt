@@ -1,79 +1,79 @@
-DATE|Monday 21 December 2026
-S|1|PM vows to take action after anonymous briefings against the King|Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
-S|1|Government says councils confident they can offer rough sleepers route off street by Christmas|The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent...
-S|1|Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet|The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.
-S|3|'People expected us to get smashed' - Atkinson on 'huge' win|Gus Atkinson says England's win in the first Test against South Africa is "huge" after some had expected the tourists to get "smashed" in Johannesburg.
-S|3|New Zealand pull off last-gasp win over Australia|A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.
-S|3|England assistant Barry on Ipswich job shortlist|England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.
-S|3|I block critics on social media - Kerkez|Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.
-S|4|Frankie Valli: The Four Seasons falsetto star who rose to the top|Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.
+DATE|Tuesday 22 December 2026
+S|1|HMRC denies 'covering up' hack stealing 8.5 million people's data|Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
+S|1|Key baby checks carried out by less qualified staff in parts of England, analysis finds|Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
+S|1|PM says smartphones for young children like giving them cigarettes|Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
+S|3|Man Utd target Watkins has 'no interest' in Premier League return|Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Man Utd and Tottenham.
+S|3|With Smith set to return, what are England's options?|With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.
+S|3|Fraser-McGurk hits fastest Big Bash century off 32 balls|Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.
+S|3|Man City appeal hearing concludes - this is what happens now|It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
 S|4|Tina Daheley named as new BBC Breakfast host|The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
-S|4|US braces for storm that could bring Christmas travel disruption|Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.
-S|4|China threatens 'measures' against US laws to restrict AI chip exports|It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+S|4|Banksy artwork covered by wooden box next to a portable toilet|The wooden box with a rectangular window has received mixed reaction from locals in Newport.
+S|4|Hydropower project threatens one of India's richest biodiversity hotspots|A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.
+S|4|Major Xbox outage stops some gamers from logging in and playing games|Xbox said it was investigating and "working to get things back to normal as soon as possible".
 AREA|0|UK|London
-R|0|Gold coins tucked away at home sell for nearly £70,000 at auction|The gold proof £5 coin from the collection found in mid Wales sold for £2,700 on 16 December.
-R|0|Door seal issue forces plane to return to Stansted|A spokesman for Ryanair says an alternative aircraft was arranged.
-R|0|Maldives says it has documents showing historic claim to Chagos Islands|Its government releases documents dating back to the 16th Century it says support the historic claim.
-W|0|Today: Light rain, 9C / 7C|Tomorrow: Cloudy, 8C / 4C
+R|0|Jude Bellingham honoured by proud hometown|The Real Madrid midfielder, who was born in Stourbridge, is praised as "an inspiration".
+R|0|UK government borrows less than expected in November|Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
+R|0|Rain and wind forecast ahead of mild Christmas Day|The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.
+W|0|Today: Cloudy, 8C / 5C|Tomorrow: Light drizzle, 12C / 6C
 AREA|1|Europe|Paris
-R|1|Romania accuses Russia of attacking three cargo ships in Nato country's waters|Concern has been growing across Europe over Russian moves against countries backing Ukraine.
-R|1|German states back commission to assess possible ban on far-right AfD|Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
-R|1|Churchill's last surviving female spy tells how she smuggled secrets past the Nazis|Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.
-W|1|Today: Light showers, 10C / 7C|Tomorrow: Light rain, 9C / 5C
+R|1|Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals|There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
+R|1|Large mosaic unearthed at school where Aristotle taught Alexander the Great|Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
+R|1|Greenland's PM says plan made in case he was seized by US|Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
+W|1|Today: Rain, 10C / 6C|Tomorrow: Light rain, 10C / 5C
 AREA|2|USA|New York
-R|2|First Lady Melania Trump calls Republican's Epstein allegations 'lies'|Thomas Massie does not back down on Sunday, calling the first lady's comments a political "distraction".
-R|2|'Dunesday' helps smash US box office record with $465m weekend|Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
-R|2|Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel|The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
-W|2|Today: Cloudy, 51F / 35F|Tomorrow: Cloudy, 45F / 31F
+R|2|Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation|The price is reportedly a quarter of the property's value - but a US government agency says "all applicable laws" were followed.
+R|2|Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'|Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
+R|2|US Congress passes AI chip export restrictions in wake of Nvidia scandal|China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+W|2|Today: Cloudy, 46F / 32F|Tomorrow: Light drizzle, 56F / 32F
 AREA|3|Canada|Toronto
-R|3|First Lady Melania Trump calls Republican's Epstein allegations 'lies'|Thomas Massie does not back down on Sunday, calling the first lady's comments a political "distraction".
-R|3|'Dunesday' helps smash US box office record with $465m weekend|Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.
-R|3|Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel|The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
-W|3|Today: Light drizzle, 5C / 0C|Tomorrow: Cloudy, 6C / 0C
+R|3|Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation|The price is reportedly a quarter of the property's value - but a US government agency says "all applicable laws" were followed.
+R|3|Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'|Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
+R|3|US Congress passes AI chip export restrictions in wake of Nvidia scandal|China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+W|3|Today: Cloudy, 6C / -2C|Tomorrow: Rain, 12C / 3C
 AREA|4|Latin America|Mexico City
+R|4|Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'|Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
 R|4|Anglo American copper mine in Chile ordered to suspend operations after spill|Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
-R|4|'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico|The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.
 R|4|Cuba says it is releasing more than 700 prisoners ahead of Christmas|Only a handful are reported by opposition media to have so far been released, including some political prisoners.
-W|4|Today: Cloudy, 22C / 11C|Tomorrow: Mostly sunny, 26C / 11C
+W|4|Today: Mostly sunny, 26C / 12C|Tomorrow: Partly cloudy, 25C / 11C
 AREA|5|Africa|Nairobi
-R|5|Equatorial Guinea president's son freed after repaying money for plane sale|Several members of President Mbasogo's family have faced embezzlement trials in recent years.
-R|5|Hiking boom draws more Kenyans to the mountains despite safety concerns|As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.
-R|5|Maldives says it has documents showing historic claim to Chagos Islands|Its government releases documents dating back to the 16th Century it says support the historic claim.
-W|5|Today: Light drizzle, 26C / 15C|Tomorrow: Light drizzle, 26C / 16C
+R|5|Nigeria shuts border crossings after influx of Arabs expelled from Niger|Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.
+R|5|'I outgrew Canada': Some Africans are moving back home - but it's not always easy|While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.
+R|5|Buzz off! Swarm of bees stops game in Benin|Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action.
+W|5|Today: Light drizzle, 26C / 16C|Tomorrow: Drizzle, 27C / 16C
 AREA|6|Middle East|Dubai
-R|6|Tens of thousands of Hezbollah supporters stage mass protest in central Beirut|The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-R|6|Hezbollah supporters protest in Beirut amid stand-off with Lebanese government|More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
-R|6|Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel|The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.
-W|6|Today: Clear and sunny, 23C / 17C|Tomorrow: Clear and sunny, 23C / 19C
+R|6|New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda|Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+R|6|'They want to traumatise a generation': Iranians tell of escalating torture and executions|Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
+R|6|Iran wakes up to third national shutdown in a month|It comes as Iran suffers one of its most severe gas shortages in recent memory.
+W|6|Today: Clear and sunny, 23C / 16C|Tomorrow: Clear and sunny, 23C / 18C
 AREA|7|India|Delhi
-R|7|A little boy's thank you letter takes this Indian film to Oscars|The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.
-R|7|Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?|Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.
-R|7|Big-money signings are sustainable, says CEO - what's going on at PSL?|The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.
-W|7|Today: Cloudy, 23C / 10C|Tomorrow: Foggy, 23C / 11C
+R|7|India bans foreigners from joining anti-government protests|The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
+R|7|Catchin' Sachin - predicting when Root might break run-scoring record|With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
+R|7|Stokes named Kolkata Knight Riders captain|Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.
+W|7|Today: Foggy, 23C / 11C|Tomorrow: Foggy, 21C / 12C
 AREA|8|East Asia|Tokyo
-R|8|Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people|Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.
+R|8|India bans foreigners from joining anti-government protests|The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
+R|8|Singapore jails man who punched passenger for reclining seat on flight|Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
 R|8|Japan approves major defence spending boost in response to 'strong sense of crisis'|The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
-R|8|Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction|Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.
-W|8|Today: Heavy drizzle, 4C / 1C|Tomorrow: Clear and sunny, 10C / -1C
+W|8|Today: Cloudy, 10C / 0C|Tomorrow: Rain, 11C / 2C
 AREA|9|Australia & NZ|Sydney
 R|9|Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people|Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.
 R|9|Sydney to host William's environmental Earthshot Prize in 2027|The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
 R|9|AI firms want Australia to change copyright laws - artists are crying foul|Artists fear the changes could weaken copyright laws, turning the country into "a kind of pariah".
-W|9|Today: Mostly sunny, 27C / 18C|Tomorrow: Thunderstorms, 31C / 21C
-FUNNY|Pilots spot mysterious, 'large object' in the sky over Chicago|The flight crew of a plane preparing to land in Chicago reported spotting a mysterious and "rather large object" they could not identify.
-FUNNY|Woman wins $100,000 lottery prize while Christmas shopping|An Ohio woman was out doing her Christmas shopping when a feeling in her hand led her to buy a scratch-off lottery ticket worth $100,000.
-JOKE|The early bird can have the worm. I'll have a lie-in and a bacon sandwich.
-HORO|Aries|A tidy-up leaves you feeling lighter - a cup of hot chocolate helps. Lucky colour: red.
-HORO|Taurus|Sharing a meal brings everyone closer - a cup of hot chocolate helps. Lucky colour: white.
-HORO|Gemini|Your kind words make someone's day - treat yourself to something sweet. Lucky colour: orange.
-HORO|Cancer|A small surprise is on its way - keep your plans simple. Lucky colour: green.
-HORO|Leo|Someone notices how helpful you are - share it with the people you love. Lucky colour: gold.
-HORO|Virgo|Good luck follows a smile today - plan something fun for the weekend. Lucky colour: red.
-HORO|Libra|A small surprise is on its way - trust your instincts. Lucky colour: gold.
-HORO|Scorpio|Sharing a meal brings everyone closer - the evening looks especially bright. Lucky colour: white.
-HORO|Sagittarius|Your sense of humour wins the day - share it with the people you love. Lucky colour: orange.
-HORO|Capricorn|A tidy-up leaves you feeling lighter - treat yourself to something sweet. Lucky colour: silver.
-HORO|Aquarius|A small surprise is on its way - treat yourself to something sweet. Lucky colour: white.
-HORO|Pisces|It's a great day to try something new - share it with the people you love. Lucky colour: gold.
-FACT|Some cats are allergic to people.
+W|9|Today: Mostly sunny, 27C / 18C|Tomorrow: Thunderstorms, 33C / 21C
+FUNNY|California woman's Doctor Doom collection earns world record|A Marvel Comics fan from California earned a Guinness World Records title for her collection of 4,884 pieces of Doctor Doom memorabilia.
+FUNNY|Md. man collects his second big lottery prize in 4 years|A Maryland man collected a $50,000 prize from a scratch-off lottery ticket less than four years after winning $30,734 from another game.
+JOKE|Why did the kid bring a ladder to school? To go to high school.
+HORO|Aries|A tidy-up leaves you feeling lighter - the evening looks especially bright. Lucky colour: silver.
+HORO|Taurus|Today is perfect for a cosy catch-up - the evening looks especially bright. Lucky colour: teal.
+HORO|Gemini|Patience pays off this week - share it with the people you love. Lucky colour: gold.
+HORO|Cancer|It's a great day to try something new - keep your plans simple. Lucky colour: pink.
+HORO|Leo|A tidy-up leaves you feeling lighter - music lifts your mood. Lucky colour: purple.
+HORO|Virgo|A creative idea sparks - a cup of hot chocolate helps. Lucky colour: orange.
+HORO|Libra|A creative idea sparks - say yes to the invite. Lucky colour: pink.
+HORO|Scorpio|Sharing a meal brings everyone closer - trust your instincts. Lucky colour: gold.
+HORO|Sagittarius|It's a great day to try something new - keep your plans simple. Lucky colour: red.
+HORO|Capricorn|A friendly face brings good news - music lifts your mood. Lucky colour: purple.
+HORO|Aquarius|A creative idea sparks - plan something fun for the weekend. Lucky colour: pink.
+HORO|Pisces|A quiet moment brings a big idea - a short walk will clear your head. Lucky colour: silver.
+FACT|Owls can't move their eyes, so they turn their heads instead.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.
