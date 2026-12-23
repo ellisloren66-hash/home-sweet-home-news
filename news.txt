@@ -1,79 +1,79 @@
-DATE|Tuesday 22 December 2026
-S|1|HMRC denies 'covering up' hack stealing 8.5 million people's data|Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
-S|1|Key baby checks carried out by less qualified staff in parts of England, analysis finds|Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
-S|1|PM says smartphones for young children like giving them cigarettes|Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
-S|3|Man Utd target Watkins has 'no interest' in Premier League return|Former Aston Villa striker Ollie Watkins has "no interest" in a move back to the Premier League after being linked with Man Utd and Tottenham.
-S|3|With Smith set to return, what are England's options?|With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.
-S|3|Fraser-McGurk hits fastest Big Bash century off 32 balls|Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.
-S|3|Man City appeal hearing concludes - this is what happens now|It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?
-S|4|Tina Daheley named as new BBC Breakfast host|The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.
-S|4|Banksy artwork covered by wooden box next to a portable toilet|The wooden box with a rectangular window has received mixed reaction from locals in Newport.
-S|4|Hydropower project threatens one of India's richest biodiversity hotspots|A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.
-S|4|Major Xbox outage stops some gamers from logging in and playing games|Xbox said it was investigating and "working to get things back to normal as soon as possible".
+DATE|Wednesday 23 December 2026
+S|1|UK renews calls for release of Jimmy Lai following reports he is in hospital|Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+S|1|Royal Navy nuclear sub is first to be dismantled at Scottish yard|Six decommissioned nuclear submarines are berthed at Rosyth, prompting concern from some about safety.
+S|1|Girl, 12, finds 700,000-year-old mammoth tooth|University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
+S|3|English players top Test rankings for first time in 67 years|Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in...
+S|3|'What happened to us can happen today' - Man Utd's relegation warning|Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.
+S|3|A broken jaw and a thriving business - why is Paul still fighting?|Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
+S|3|Will Tour's super grand depart spark new golden era in UK?|A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new...
+S|4|Clint Eastwood: The Man With No Name who became a giant of American cinema|Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
+S|4|Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career|After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
+S|4|Final supermoon of 2026 to brighten UK skies tonight|December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.
+S|4|Why new US chip controls will be all but impossible to enforce|Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.
 AREA|0|UK|London
-R|0|Jude Bellingham honoured by proud hometown|The Real Madrid midfielder, who was born in Stourbridge, is praised as "an inspiration".
-R|0|UK government borrows less than expected in November|Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.
-R|0|Rain and wind forecast ahead of mild Christmas Day|The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.
-W|0|Today: Cloudy, 8C / 5C|Tomorrow: Light drizzle, 12C / 6C
+R|0|Exceptionally mild weather could break Christmas temperature records|Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+R|0|Watch: Winter solstice sunrise celebrations at Stonehenge|There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
+R|0|Meteor showers and a double rainbow - your most stunning weather photos of 2026|Look back at some of the most striking photographs sent in by BBC Weather Watchers.
+W|0|Today: Light drizzle, 12C / 6C|Tomorrow: Light drizzle, 13C / 9C
 AREA|1|Europe|Paris
-R|1|Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals|There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.
+R|1|Serbia's student movement finally agrees choice for PM two months after ousting Vučić|As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
+R|1|Man fined €150 for early alarm clock in Austria|Residents have now raised their voices in defence of the offender - arguing that the penalty was disproportionate.
 R|1|Large mosaic unearthed at school where Aristotle taught Alexander the Great|Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
-R|1|Greenland's PM says plan made in case he was seized by US|Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.
-W|1|Today: Rain, 10C / 6C|Tomorrow: Light rain, 10C / 5C
+W|1|Today: Cloudy, 10C / 6C|Tomorrow: Cloudy, 11C / 7C
 AREA|2|USA|New York
-R|2|Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation|The price is reportedly a quarter of the property's value - but a US government agency says "all applicable laws" were followed.
-R|2|Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'|Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
-R|2|US Congress passes AI chip export restrictions in wake of Nvidia scandal|China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
-W|2|Today: Cloudy, 46F / 32F|Tomorrow: Light drizzle, 56F / 32F
+R|2|In pictures: Clint Eastwood's life on screen and off|See images from his most famous films and a life that took him from the Oscars to the White House.
+R|2|No immediate plan for further military action in Iran, says Trump after Eisenkot meeting|In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+R|2|Why are tensions high between the US and Cuba right now?|A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
+W|2|Today: Cloudy, 60F / 36F|Tomorrow: Heavy rain, 61F / 52F
 AREA|3|Canada|Toronto
-R|3|Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation|The price is reportedly a quarter of the property's value - but a US government agency says "all applicable laws" were followed.
-R|3|Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'|Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
-R|3|US Congress passes AI chip export restrictions in wake of Nvidia scandal|China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
-W|3|Today: Cloudy, 6C / -2C|Tomorrow: Rain, 12C / 3C
+R|3|In pictures: Clint Eastwood's life on screen and off|See images from his most famous films and a life that took him from the Oscars to the White House.
+R|3|No immediate plan for further military action in Iran, says Trump after Eisenkot meeting|In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+R|3|Why are tensions high between the US and Cuba right now?|A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
+W|3|Today: Rain, 11C / 4C|Tomorrow: Rain, 13C / -1C
 AREA|4|Latin America|Mexico City
+R|4|An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?|The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
 R|4|Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'|Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
 R|4|Anglo American copper mine in Chile ordered to suspend operations after spill|Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
-R|4|Cuba says it is releasing more than 700 prisoners ahead of Christmas|Only a handful are reported by opposition media to have so far been released, including some political prisoners.
-W|4|Today: Mostly sunny, 26C / 12C|Tomorrow: Partly cloudy, 25C / 11C
+W|4|Today: Light drizzle, 24C / 11C|Tomorrow: Cloudy, 21C / 10C
 AREA|5|Africa|Nairobi
+R|5|Somalia's national airline is back, but for how long can it stay airborne?|Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.
+R|5|Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill|The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.
 R|5|Nigeria shuts border crossings after influx of Arabs expelled from Niger|Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.
-R|5|'I outgrew Canada': Some Africans are moving back home - but it's not always easy|While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.
-R|5|Buzz off! Swarm of bees stops game in Benin|Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action.
-W|5|Today: Light drizzle, 26C / 16C|Tomorrow: Drizzle, 27C / 16C
+W|5|Today: Light drizzle, 27C / 16C|Tomorrow: Drizzle, 25C / 16C
 AREA|6|Middle East|Dubai
-R|6|New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda|Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+R|6|No immediate plan for further military action in Iran, says Trump after Eisenkot meeting|In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
 R|6|'They want to traumatise a generation': Iranians tell of escalating torture and executions|Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
 R|6|Iran wakes up to third national shutdown in a month|It comes as Iran suffers one of its most severe gas shortages in recent memory.
-W|6|Today: Clear and sunny, 23C / 16C|Tomorrow: Clear and sunny, 23C / 18C
+W|6|Today: Clear and sunny, 23C / 17C|Tomorrow: Clear and sunny, 23C / 16C
 AREA|7|India|Delhi
+R|7|India-Bangladesh tensions simmer as Hasina signals bid to return|The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
 R|7|India bans foreigners from joining anti-government protests|The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
-R|7|Catchin' Sachin - predicting when Root might break run-scoring record|With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.
-R|7|Stokes named Kolkata Knight Riders captain|Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.
-W|7|Today: Foggy, 23C / 11C|Tomorrow: Foggy, 21C / 12C
+R|7|Hydropower project threatens one of India's richest biodiversity hotspots|A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.
+W|7|Today: Foggy, 21C / 12C|Tomorrow: Cloudy, 23C / 12C
 AREA|8|East Asia|Tokyo
+R|8|India-Bangladesh tensions simmer as Hasina signals bid to return|The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
 R|8|India bans foreigners from joining anti-government protests|The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
 R|8|Singapore jails man who punched passenger for reclining seat on flight|Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
-R|8|Japan approves major defence spending boost in response to 'strong sense of crisis'|The plan said China was Japan's "greatest strategic challenge", prompting Beijing to accuse Tokyo of threatening regional peace.
-W|8|Today: Cloudy, 10C / 0C|Tomorrow: Rain, 11C / 2C
+W|8|Today: Light rain, 12C / 1C|Tomorrow: Rain, 16C / 6C
 AREA|9|Australia & NZ|Sydney
 R|9|Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people|Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.
-R|9|Sydney to host William's environmental Earthshot Prize in 2027|The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".
 R|9|AI firms want Australia to change copyright laws - artists are crying foul|Artists fear the changes could weaken copyright laws, turning the country into "a kind of pariah".
-W|9|Today: Mostly sunny, 27C / 18C|Tomorrow: Thunderstorms, 33C / 21C
-FUNNY|California woman's Doctor Doom collection earns world record|A Marvel Comics fan from California earned a Guinness World Records title for her collection of 4,884 pieces of Doctor Doom memorabilia.
-FUNNY|Md. man collects his second big lottery prize in 4 years|A Maryland man collected a $50,000 prize from a scratch-off lottery ticket less than four years after winning $30,734 from another game.
-JOKE|Why did the kid bring a ladder to school? To go to high school.
-HORO|Aries|A tidy-up leaves you feeling lighter - the evening looks especially bright. Lucky colour: silver.
-HORO|Taurus|Today is perfect for a cosy catch-up - the evening looks especially bright. Lucky colour: teal.
-HORO|Gemini|Patience pays off this week - share it with the people you love. Lucky colour: gold.
-HORO|Cancer|It's a great day to try something new - keep your plans simple. Lucky colour: pink.
-HORO|Leo|A tidy-up leaves you feeling lighter - music lifts your mood. Lucky colour: purple.
-HORO|Virgo|A creative idea sparks - a cup of hot chocolate helps. Lucky colour: orange.
-HORO|Libra|A creative idea sparks - say yes to the invite. Lucky colour: pink.
-HORO|Scorpio|Sharing a meal brings everyone closer - trust your instincts. Lucky colour: gold.
-HORO|Sagittarius|It's a great day to try something new - keep your plans simple. Lucky colour: red.
-HORO|Capricorn|A friendly face brings good news - music lifts your mood. Lucky colour: purple.
-HORO|Aquarius|A creative idea sparks - plan something fun for the weekend. Lucky colour: pink.
-HORO|Pisces|A quiet moment brings a big idea - a short walk will clear your head. Lucky colour: silver.
-FACT|Owls can't move their eyes, so they turn their heads instead.
+R|9|How friends risked a house deposit on radio rights after sandpapergate|How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.
+W|9|Today: Thunderstorms, 35C / 21C|Tomorrow: Thunderstorms, 22C / 15C
+FUNNY|Look: Owl attempts to grab chihuahua, crashes into parked car|Animal rescuers in Georgia were called out to help an owl that attempted to grab a chihuahua but instead wound up stuck in the front grille of a car.
+FUNNY|Ohio woman's $100,000 lottery ticket was a birthday present|An Ohio woman scored a $100,000 prize from a scratch-off lottery ticket she received as a birthday gift.
+JOKE|My plants and I have one thing in common: we both need more sunlight and less drama.
+HORO|Aries|Patience pays off this week - trust your instincts. Lucky colour: pink.
+HORO|Taurus|It's a great day to try something new - listen before you decide. Lucky colour: blue.
+HORO|Gemini|It's a great day to try something new - treat yourself to something sweet. Lucky colour: teal.
+HORO|Cancer|A small surprise is on its way - trust your instincts. Lucky colour: green.
+HORO|Leo|An old friend may get in touch - treat yourself to something sweet. Lucky colour: red.
+HORO|Virgo|Patience pays off this week - plan something fun for the weekend. Lucky colour: silver.
+HORO|Libra|An old friend may get in touch - music lifts your mood. Lucky colour: orange.
+HORO|Scorpio|A quiet moment brings a big idea - a game night is a winner. Lucky colour: gold.
+HORO|Sagittarius|Good luck follows a smile today - a game night is a winner. Lucky colour: orange.
+HORO|Capricorn|Good luck follows a smile today - treat yourself to something sweet. Lucky colour: teal.
+HORO|Aquarius|Sharing a meal brings everyone closer - a game night is a winner. Lucky colour: green.
+HORO|Pisces|A creative idea sparks - say yes to the invite. Lucky colour: teal.
+FACT|The Moon is drifting away from Earth by about 3.8cm a year.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.
