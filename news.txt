@@ -1,79 +1,79 @@
-DATE|Wednesday 23 December 2026
-S|1|UK renews calls for release of Jimmy Lai following reports he is in hospital|Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
-S|1|Royal Navy nuclear sub is first to be dismantled at Scottish yard|Six decommissioned nuclear submarines are berthed at Rosyth, prompting concern from some about safety.
-S|1|Girl, 12, finds 700,000-year-old mammoth tooth|University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
-S|3|English players top Test rankings for first time in 67 years|Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in...
-S|3|'What happened to us can happen today' - Man Utd's relegation warning|Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.
-S|3|A broken jaw and a thriving business - why is Paul still fighting?|Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
-S|3|Will Tour's super grand depart spark new golden era in UK?|A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new...
-S|4|Clint Eastwood: The Man With No Name who became a giant of American cinema|Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
-S|4|Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career|After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
-S|4|Final supermoon of 2026 to brighten UK skies tonight|December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.
-S|4|Why new US chip controls will be all but impossible to enforce|Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.
+DATE|Thursday 24 December 2026
+S|1|Drone restrictions introduced at over 150 UK defence sites|The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
+S|1|One in four Church of England senior bishop posts vacant at Christmas|The Church is facing accusations that the appointment system is gridlocked by political differences.
+S|1|Medal thieves are scum of the earth, MP Carns says|Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
+S|3|'In the dark ages' - or is rugby finally letting stars shine?|Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?
+S|3|Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season|Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?
+S|3|Van Gerwen through but seeds tumble at Ally Pally|Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.
+S|3|'Fighting on Christmas Day' - Cameron on Mayer rematch|British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.
+S|4|How a small audio drama studio is landing big names|Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio.
+S|4|'I feel like an alien' says Zoella as she returns to YouTube|Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
+S|4|A stormy Christmas Eve and more travel disruption ahead for millions of Americans|The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.
+S|4|Sale of Meta smart glasses banned in Netherlands|Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
 AREA|0|UK|London
-R|0|Exceptionally mild weather could break Christmas temperature records|Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-R|0|Watch: Winter solstice sunrise celebrations at Stonehenge|There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.
-R|0|Meteor showers and a double rainbow - your most stunning weather photos of 2026|Look back at some of the most striking photographs sent in by BBC Weather Watchers.
-W|0|Today: Light drizzle, 12C / 6C|Tomorrow: Light drizzle, 13C / 9C
+R|0|Farage taxes not being investigated by HMRC, Reform UK says|The clarification comes after Nigel Farage tells an interviewer tax authorities are "all over" him.
+R|0|Anger over HS2 construction work on Christmas Day|Residents living next to an HS2 construction site in west London say they are angry work will continue on Christmas Day.
+R|0|Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name|Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+W|0|Today: Light drizzle, 13C / 10C|Tomorrow: Cloudy, 14C / 13C
 AREA|1|Europe|Paris
+R|1|Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare|In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
 R|1|Serbia's student movement finally agrees choice for PM two months after ousting Vučić|As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
 R|1|Man fined €150 for early alarm clock in Austria|Residents have now raised their voices in defence of the offender - arguing that the penalty was disproportionate.
-R|1|Large mosaic unearthed at school where Aristotle taught Alexander the Great|Greece's culture minister says the discovery is "one of the most beautiful" mosaics from the Classical era.
-W|1|Today: Cloudy, 10C / 6C|Tomorrow: Cloudy, 11C / 7C
+W|1|Today: Cloudy, 11C / 7C|Tomorrow: Light rain, 13C / 11C
 AREA|2|USA|New York
-R|2|In pictures: Clint Eastwood's life on screen and off|See images from his most famous films and a life that took him from the Oscars to the White House.
-R|2|No immediate plan for further military action in Iran, says Trump after Eisenkot meeting|In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+R|2|US-China trade truce extended by six months|The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
+R|2|How Hollywood gunslinger Clint Eastwood turned his sights on local politics|Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.
 R|2|Why are tensions high between the US and Cuba right now?|A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
-W|2|Today: Cloudy, 60F / 36F|Tomorrow: Heavy rain, 61F / 52F
+W|2|Today: Heavy rain, 63F / 53F|Tomorrow: Heavy snow, 53F / 32F
 AREA|3|Canada|Toronto
-R|3|In pictures: Clint Eastwood's life on screen and off|See images from his most famous films and a life that took him from the Oscars to the White House.
-R|3|No immediate plan for further military action in Iran, says Trump after Eisenkot meeting|In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+R|3|US-China trade truce extended by six months|The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
+R|3|How Hollywood gunslinger Clint Eastwood turned his sights on local politics|Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.
 R|3|Why are tensions high between the US and Cuba right now?|A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
-W|3|Today: Rain, 11C / 4C|Tomorrow: Rain, 13C / -1C
+W|3|Today: Rain, 12C / 0C|Tomorrow: Snow, 0C / -2C
 AREA|4|Latin America|Mexico City
 R|4|An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?|The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
 R|4|Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'|Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
 R|4|Anglo American copper mine in Chile ordered to suspend operations after spill|Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
-W|4|Today: Light drizzle, 24C / 11C|Tomorrow: Cloudy, 21C / 10C
+W|4|Today: Cloudy, 23C / 11C|Tomorrow: Light drizzle, 20C / 9C
 AREA|5|Africa|Nairobi
+R|5|'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab|Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.
 R|5|Somalia's national airline is back, but for how long can it stay airborne?|Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.
 R|5|Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill|The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.
-R|5|Nigeria shuts border crossings after influx of Arabs expelled from Niger|Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.
-W|5|Today: Light drizzle, 27C / 16C|Tomorrow: Drizzle, 25C / 16C
+W|5|Today: Drizzle, 26C / 17C|Tomorrow: Drizzle, 25C / 16C
 AREA|6|Middle East|Dubai
+R|6|Grotto believed to be birthplace of Jesus gets first makeover for 600 years|Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
+R|6|Hezbollah supporters disrupt Beirut airport access as protests intensify|Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
 R|6|No immediate plan for further military action in Iran, says Trump after Eisenkot meeting|In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
-R|6|'They want to traumatise a generation': Iranians tell of escalating torture and executions|Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
-R|6|Iran wakes up to third national shutdown in a month|It comes as Iran suffers one of its most severe gas shortages in recent memory.
-W|6|Today: Clear and sunny, 23C / 17C|Tomorrow: Clear and sunny, 23C / 16C
+W|6|Today: Clear and sunny, 24C / 15C|Tomorrow: Clear and sunny, 23C / 15C
 AREA|7|India|Delhi
+R|7|The doctor taking on India's healthcare giants to save children|An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.
 R|7|India-Bangladesh tensions simmer as Hasina signals bid to return|The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
 R|7|India bans foreigners from joining anti-government protests|The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
-R|7|Hydropower project threatens one of India's richest biodiversity hotspots|A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.
-W|7|Today: Foggy, 21C / 12C|Tomorrow: Cloudy, 23C / 12C
+W|7|Today: Mostly sunny, 23C / 13C|Tomorrow: Partly cloudy, 24C / 14C
 AREA|8|East Asia|Tokyo
-R|8|India-Bangladesh tensions simmer as Hasina signals bid to return|The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
-R|8|India bans foreigners from joining anti-government protests|The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
-R|8|Singapore jails man who punched passenger for reclining seat on flight|Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.
-W|8|Today: Light rain, 12C / 1C|Tomorrow: Rain, 16C / 6C
+R|8|The doctor taking on India's healthcare giants to save children|An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.
+R|8|Fried chicken, strawberry cake and a date: Christmas, Japanese style|Japan has its version of Christmas - with lights, cake and, often, a date
+R|8|UK renews calls for release of Jimmy Lai following reports he is in hospital|Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+W|8|Today: Rain, 16C / 5C|Tomorrow: Heavy rain, 8C / 4C
 AREA|9|Australia & NZ|Sydney
+R|9|'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover|Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
 R|9|Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people|Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.
 R|9|AI firms want Australia to change copyright laws - artists are crying foul|Artists fear the changes could weaken copyright laws, turning the country into "a kind of pariah".
-R|9|How friends risked a house deposit on radio rights after sandpapergate|How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.
-W|9|Today: Thunderstorms, 35C / 21C|Tomorrow: Thunderstorms, 22C / 15C
-FUNNY|Look: Owl attempts to grab chihuahua, crashes into parked car|Animal rescuers in Georgia were called out to help an owl that attempted to grab a chihuahua but instead wound up stuck in the front grille of a car.
-FUNNY|Ohio woman's $100,000 lottery ticket was a birthday present|An Ohio woman scored a $100,000 prize from a scratch-off lottery ticket she received as a birthday gift.
-JOKE|My plants and I have one thing in common: we both need more sunlight and less drama.
-HORO|Aries|Patience pays off this week - trust your instincts. Lucky colour: pink.
-HORO|Taurus|It's a great day to try something new - listen before you decide. Lucky colour: blue.
-HORO|Gemini|It's a great day to try something new - treat yourself to something sweet. Lucky colour: teal.
-HORO|Cancer|A small surprise is on its way - trust your instincts. Lucky colour: green.
-HORO|Leo|An old friend may get in touch - treat yourself to something sweet. Lucky colour: red.
-HORO|Virgo|Patience pays off this week - plan something fun for the weekend. Lucky colour: silver.
-HORO|Libra|An old friend may get in touch - music lifts your mood. Lucky colour: orange.
-HORO|Scorpio|A quiet moment brings a big idea - a game night is a winner. Lucky colour: gold.
-HORO|Sagittarius|Good luck follows a smile today - a game night is a winner. Lucky colour: orange.
-HORO|Capricorn|Good luck follows a smile today - treat yourself to something sweet. Lucky colour: teal.
-HORO|Aquarius|Sharing a meal brings everyone closer - a game night is a winner. Lucky colour: green.
-HORO|Pisces|A creative idea sparks - say yes to the invite. Lucky colour: teal.
-FACT|The Moon is drifting away from Earth by about 3.8cm a year.
+W|9|Today: Thunderstorms, 22C / 15C|Tomorrow: Thunderstorms, 19C / 15C
+FUNNY|Watch: Huge lizard found in rafters at home under construction|An Australian reptile wrangler was called out to a house under construction to remove a massive goanna lizard found lounging in the rafters.
+FUNNY|Man decorates beard with a record-breaking 6.96 pounds of mistletoe|An Idaho man decorated his beard with 6.96 pounds of mistletoe at a charity event to break a seasonally-appropriate Guinness World Record.
+JOKE|What did the left eye say to the right eye? Between us, something smells.
+HORO|Aries|Your kind words make someone's day - say yes to the invite. Lucky colour: teal.
+HORO|Taurus|Sharing a meal brings everyone closer - listen before you decide. Lucky colour: red.
+HORO|Gemini|Take things slowly and enjoy a warm drink - a short walk will clear your head. Lucky colour: orange.
+HORO|Cancer|A quiet moment brings a big idea - plan something fun for the weekend. Lucky colour: gold.
+HORO|Leo|Take things slowly and enjoy a warm drink - the evening looks especially bright. Lucky colour: orange.
+HORO|Virgo|Take things slowly and enjoy a warm drink - treat yourself to something sweet. Lucky colour: orange.
+HORO|Libra|Today is perfect for a cosy catch-up - music lifts your mood. Lucky colour: orange.
+HORO|Scorpio|Good luck follows a smile today - a cup of hot chocolate helps. Lucky colour: orange.
+HORO|Sagittarius|Today is perfect for a cosy catch-up - a game night is a winner. Lucky colour: red.
+HORO|Capricorn|Good luck follows a smile today - keep your plans simple. Lucky colour: teal.
+HORO|Aquarius|A small surprise is on its way - a cup of hot chocolate helps. Lucky colour: teal.
+HORO|Pisces|A quiet moment brings a big idea - keep your plans simple. Lucky colour: teal.
+FACT|Carrots were originally purple.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.
