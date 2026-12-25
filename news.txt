@@ -1,79 +1,79 @@
-DATE|Thursday 24 December 2026
-S|1|Drone restrictions introduced at over 150 UK defence sites|The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
-S|1|One in four Church of England senior bishop posts vacant at Christmas|The Church is facing accusations that the appointment system is gridlocked by political differences.
-S|1|Medal thieves are scum of the earth, MP Carns says|Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
-S|3|'In the dark ages' - or is rugby finally letting stars shine?|Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?
-S|3|Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season|Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?
-S|3|Van Gerwen through but seeds tumble at Ally Pally|Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.
-S|3|'Fighting on Christmas Day' - Cameron on Mayer rematch|British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.
+DATE|Friday 25 December 2026
+S|1|Camilla misses traditional service at Sandringham due to flu|Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
+S|1|UK records its mildest Christmas Day morning on record|After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
+S|1|Ignore talk of a divided society, Archbishop of Canterbury says|Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.
+S|3|The 26 best sports photos of 2026 - and the stories behind them|How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?
+S|3|Tribe out of tour after Christmas Eve eye surgery|Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
+S|3|66 goals in 10 games - the most remarkable day in English football history?|If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
+S|3|When England's players held a Christmas panto|How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.
 S|4|How a small audio drama studio is landing big names|Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio.
 S|4|'I feel like an alien' says Zoella as she returns to YouTube|Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
-S|4|A stormy Christmas Eve and more travel disruption ahead for millions of Americans|The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.
+S|4|I'm spending Christmas Day on Christmas Island with 100 million crabs|A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.
 S|4|Sale of Meta smart glasses banned in Netherlands|Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
 AREA|0|UK|London
-R|0|Farage taxes not being investigated by HMRC, Reform UK says|The clarification comes after Nigel Farage tells an interviewer tax authorities are "all over" him.
-R|0|Anger over HS2 construction work on Christmas Day|Residents living next to an HS2 construction site in west London say they are angry work will continue on Christmas Day.
-R|0|Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name|Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
-W|0|Today: Light drizzle, 13C / 10C|Tomorrow: Cloudy, 14C / 13C
+R|0|Owner of 'best beach hut' explains Britain's obsession with them|Sebastian Blair, who waited nine years to get his beach hut, calls them a "quirky, British thing".
+R|0|Medal thieves are scum of the earth, MP Carns says|Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
+R|0|Drone restrictions introduced at over 150 UK defence sites|The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
+W|0|Today: Cloudy, 14C / 12C|Tomorrow: Light rain, 13C / 6C
 AREA|1|Europe|Paris
+R|1|Zelensky and Putin say truce largely holding as Ukraine and allies call for extension|The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
+R|1|Kremlin dismisses calls to extend 48-hour Ukraine truce|It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.
 R|1|Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare|In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-R|1|Serbia's student movement finally agrees choice for PM two months after ousting Vučić|As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
-R|1|Man fined €150 for early alarm clock in Austria|Residents have now raised their voices in defence of the offender - arguing that the penalty was disproportionate.
-W|1|Today: Cloudy, 11C / 7C|Tomorrow: Light rain, 13C / 11C
+W|1|Today: Light rain, 13C / 10C|Tomorrow: Light rain, 12C / 9C
 AREA|2|USA|New York
+R|2|Christmas Eve storms bring flight chaos and flood warnings to US|Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 R|2|US-China trade truce extended by six months|The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
-R|2|How Hollywood gunslinger Clint Eastwood turned his sights on local politics|Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.
-R|2|Why are tensions high between the US and Cuba right now?|A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
-W|2|Today: Heavy rain, 63F / 53F|Tomorrow: Heavy snow, 53F / 32F
+R|2|Where's Santa? Trump answers kids' calls to Norad tracker|The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+W|2|Today: Heavy drizzle, 57F / 32F|Tomorrow: Cloudy, 43F / 32F
 AREA|3|Canada|Toronto
+R|3|Christmas Eve storms bring flight chaos and flood warnings to US|Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 R|3|US-China trade truce extended by six months|The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
-R|3|How Hollywood gunslinger Clint Eastwood turned his sights on local politics|Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.
-R|3|Why are tensions high between the US and Cuba right now?|A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
-W|3|Today: Rain, 12C / 0C|Tomorrow: Snow, 0C / -2C
+R|3|Where's Santa? Trump answers kids' calls to Norad tracker|The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+W|3|Today: Cloudy, -1C / -2C|Tomorrow: Cloudy, 6C / -1C
 AREA|4|Latin America|Mexico City
 R|4|An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?|The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
 R|4|Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'|Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
 R|4|Anglo American copper mine in Chile ordered to suspend operations after spill|Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
-W|4|Today: Cloudy, 23C / 11C|Tomorrow: Light drizzle, 20C / 9C
+W|4|Today: Light drizzle, 20C / 8C|Tomorrow: Cloudy, 24C / 9C
 AREA|5|Africa|Nairobi
+R|5|The Nairobi roundabout home to 50 churches|The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.
 R|5|'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab|Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.
 R|5|Somalia's national airline is back, but for how long can it stay airborne?|Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.
-R|5|Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill|The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.
-W|5|Today: Drizzle, 26C / 17C|Tomorrow: Drizzle, 25C / 16C
+W|5|Today: Light showers, 25C / 17C|Tomorrow: Drizzle, 25C / 16C
 AREA|6|Middle East|Dubai
 R|6|Grotto believed to be birthplace of Jesus gets first makeover for 600 years|Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
 R|6|Hezbollah supporters disrupt Beirut airport access as protests intensify|Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
 R|6|No immediate plan for further military action in Iran, says Trump after Eisenkot meeting|In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
-W|6|Today: Clear and sunny, 24C / 15C|Tomorrow: Clear and sunny, 23C / 15C
+W|6|Today: Clear and sunny, 23C / 15C|Tomorrow: Clear and sunny, 22C / 16C
 AREA|7|India|Delhi
 R|7|The doctor taking on India's healthcare giants to save children|An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.
 R|7|India-Bangladesh tensions simmer as Hasina signals bid to return|The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
 R|7|India bans foreigners from joining anti-government protests|The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
-W|7|Today: Mostly sunny, 23C / 13C|Tomorrow: Partly cloudy, 24C / 14C
+W|7|Today: Cloudy, 24C / 14C|Tomorrow: Cloudy, 24C / 16C
 AREA|8|East Asia|Tokyo
 R|8|The doctor taking on India's healthcare giants to save children|An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.
 R|8|Fried chicken, strawberry cake and a date: Christmas, Japanese style|Japan has its version of Christmas - with lights, cake and, often, a date
 R|8|UK renews calls for release of Jimmy Lai following reports he is in hospital|Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
-W|8|Today: Rain, 16C / 5C|Tomorrow: Heavy rain, 8C / 4C
+W|8|Today: Light rain, 7C / 3C|Tomorrow: Cloudy, 7C / 1C
 AREA|9|Australia & NZ|Sydney
 R|9|'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover|Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
 R|9|Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people|Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.
 R|9|AI firms want Australia to change copyright laws - artists are crying foul|Artists fear the changes could weaken copyright laws, turning the country into "a kind of pariah".
-W|9|Today: Thunderstorms, 22C / 15C|Tomorrow: Thunderstorms, 19C / 15C
-FUNNY|Watch: Huge lizard found in rafters at home under construction|An Australian reptile wrangler was called out to a house under construction to remove a massive goanna lizard found lounging in the rafters.
-FUNNY|Man decorates beard with a record-breaking 6.96 pounds of mistletoe|An Idaho man decorated his beard with 6.96 pounds of mistletoe at a charity event to break a seasonally-appropriate Guinness World Record.
-JOKE|What did the left eye say to the right eye? Between us, something smells.
-HORO|Aries|Your kind words make someone's day - say yes to the invite. Lucky colour: teal.
-HORO|Taurus|Sharing a meal brings everyone closer - listen before you decide. Lucky colour: red.
-HORO|Gemini|Take things slowly and enjoy a warm drink - a short walk will clear your head. Lucky colour: orange.
-HORO|Cancer|A quiet moment brings a big idea - plan something fun for the weekend. Lucky colour: gold.
-HORO|Leo|Take things slowly and enjoy a warm drink - the evening looks especially bright. Lucky colour: orange.
-HORO|Virgo|Take things slowly and enjoy a warm drink - treat yourself to something sweet. Lucky colour: orange.
-HORO|Libra|Today is perfect for a cosy catch-up - music lifts your mood. Lucky colour: orange.
-HORO|Scorpio|Good luck follows a smile today - a cup of hot chocolate helps. Lucky colour: orange.
-HORO|Sagittarius|Today is perfect for a cosy catch-up - a game night is a winner. Lucky colour: red.
-HORO|Capricorn|Good luck follows a smile today - keep your plans simple. Lucky colour: teal.
-HORO|Aquarius|A small surprise is on its way - a cup of hot chocolate helps. Lucky colour: teal.
-HORO|Pisces|A quiet moment brings a big idea - keep your plans simple. Lucky colour: teal.
-FACT|Carrots were originally purple.
+W|9|Today: Thunderstorms, 20C / 14C|Tomorrow: Showers, 22C / 15C
+FUNNY|Watch: 'Poo Poo Pee Pee House' brings holiday levity to Minneapolis|A Minnesota woman's annual humorous holiday display has earned her home an unusual nickname: "The Poo Poo Pee Pee House."
+FUNNY|NORAD tracks Santa Claus' journey for a 71st year|The North American Aerospace Defense Command, or NORAD, kicked off its 71st annual mission to track Santa Claus' journey across the globe.
+JOKE|Nothing says 'I'm an adult' like getting excited about a new sponge.
+HORO|Aries|Laughter is on the cards - plan something fun for the weekend. Lucky colour: purple.
+HORO|Taurus|Sharing a meal brings everyone closer - a short walk will clear your head. Lucky colour: silver.
+HORO|Gemini|A friendly face brings good news - a cup of hot chocolate helps. Lucky colour: purple.
+HORO|Cancer|An old friend may get in touch - a game night is a winner. Lucky colour: teal.
+HORO|Leo|A creative idea sparks - keep your plans simple. Lucky colour: blue.
+HORO|Virgo|Laughter is on the cards - plan something fun for the weekend. Lucky colour: white.
+HORO|Libra|Your kind words make someone's day - keep your plans simple. Lucky colour: pink.
+HORO|Scorpio|Sharing a meal brings everyone closer - treat yourself to something sweet. Lucky colour: gold.
+HORO|Sagittarius|Take things slowly and enjoy a warm drink - keep your plans simple. Lucky colour: orange.
+HORO|Capricorn|A small surprise is on its way - a short walk will clear your head. Lucky colour: green.
+HORO|Aquarius|An old friend may get in touch - the evening looks especially bright. Lucky colour: silver.
+HORO|Pisces|Patience pays off this week - share it with the people you love. Lucky colour: silver.
+FACT|A teaspoon of honey is the life's work of about twelve bees.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.
