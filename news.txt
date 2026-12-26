@@ -1,79 +1,79 @@
-DATE|Friday 25 December 2026
-S|1|Camilla misses traditional service at Sandringham due to flu|Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
-S|1|UK records its mildest Christmas Day morning on record|After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
-S|1|Ignore talk of a divided society, Archbishop of Canterbury says|Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.
-S|3|The 26 best sports photos of 2026 - and the stories behind them|How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?
-S|3|Tribe out of tour after Christmas Eve eye surgery|Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
-S|3|66 goals in 10 games - the most remarkable day in English football history?|If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
-S|3|When England's players held a Christmas panto|How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.
-S|4|How a small audio drama studio is landing big names|Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio.
-S|4|'I feel like an alien' says Zoella as she returns to YouTube|Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
-S|4|I'm spending Christmas Day on Christmas Island with 100 million crabs|A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.
-S|4|Sale of Meta smart glasses banned in Netherlands|Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+DATE|Saturday 26 December 2026
+S|1|Unlicensed betting sponsors to be banned from Premier League|Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
+S|1|Heavy rain and strong winds to disrupt Boxing Day plans|After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
+S|1|Technology must never eclipse light of humanity, King says in Christmas broadcast|This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+S|3|'It felt like the backyard' - LeBron and Bronny make father-son history|LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.
+S|3|Bears seal play-off spot as Bills close in on AFC top seed|The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.
+S|3|The reasons behind Liverpool's curious running stats|Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
+S|3|From caravans to Las Vegas - Palmowski's road to F1 Academy glory|After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.
+S|4|Strictly Come Dancing crowns its Christmas champions|The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
+S|4|Harry Potter fans and critics give their verdicts on new TV show|After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
+S|4|US storms leave thousands without power and travel disrupted on Christmas Day|The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
+S|4|German voice actors who fear being dubbed out of existence by AI|Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.
 AREA|0|UK|London
-R|0|Owner of 'best beach hut' explains Britain's obsession with them|Sebastian Blair, who waited nine years to get his beach hut, calls them a "quirky, British thing".
-R|0|Medal thieves are scum of the earth, MP Carns says|Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
-R|0|Drone restrictions introduced at over 150 UK defence sites|The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
-W|0|Today: Cloudy, 14C / 12C|Tomorrow: Light rain, 13C / 6C
+R|0|Dad and son rescued from beach mud on Christmas Day|The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.
+R|0|More than 12,000 assaults on school staff in five years|More than 170 assaults resulted in injuries that required the member of staff to take at least three days off work.
+R|0|UK player wins EuroMillions £44.8m Christmas Day jackpot|The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
+W|0|Today: Light rain, 13C / 6C|Tomorrow: Cloudy, 11C / 6C
 AREA|1|Europe|Paris
-R|1|Zelensky and Putin say truce largely holding as Ukraine and allies call for extension|The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
-R|1|Kremlin dismisses calls to extend 48-hour Ukraine truce|It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.
+R|1|Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing|The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
 R|1|Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare|In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-W|1|Today: Light rain, 13C / 10C|Tomorrow: Light rain, 12C / 9C
+R|1|Sale of Meta smart glasses banned in Netherlands|Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+W|1|Today: Light rain, 11C / 9C|Tomorrow: Light rain, 11C / 8C
 AREA|2|USA|New York
-R|2|Christmas Eve storms bring flight chaos and flood warnings to US|Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 R|2|US-China trade truce extended by six months|The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
-R|2|Where's Santa? Trump answers kids' calls to Norad tracker|The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
-W|2|Today: Heavy drizzle, 57F / 32F|Tomorrow: Cloudy, 43F / 32F
+R|2|Bruce Willis' wife calls for US dementia registry|Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+R|2|Rare pygmy hippo born at Virginia zoo days before Christmas|Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
+W|2|Today: Cloudy, 42F / 31F|Tomorrow: Cloudy, 47F / 34F
 AREA|3|Canada|Toronto
-R|3|Christmas Eve storms bring flight chaos and flood warnings to US|Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 R|3|US-China trade truce extended by six months|The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
-R|3|Where's Santa? Trump answers kids' calls to Norad tracker|The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
-W|3|Today: Cloudy, -1C / -2C|Tomorrow: Cloudy, 6C / -1C
+R|3|Bruce Willis' wife calls for US dementia registry|Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+R|3|Rare pygmy hippo born at Virginia zoo days before Christmas|Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
+W|3|Today: Cloudy, 6C / 0C|Tomorrow: Light drizzle, 5C / 0C
 AREA|4|Latin America|Mexico City
 R|4|An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?|The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
 R|4|Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'|Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.
-R|4|Anglo American copper mine in Chile ordered to suspend operations after spill|Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.
-W|4|Today: Light drizzle, 20C / 8C|Tomorrow: Cloudy, 24C / 9C
+R|4|Why are tensions high between the US and Cuba right now?|A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
+W|4|Today: Mostly sunny, 23C / 9C|Tomorrow: Mostly sunny, 20C / 9C
 AREA|5|Africa|Nairobi
+R|5|Love Is Blind South Africa fuels debate over paying bride prices|While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.
 R|5|The Nairobi roundabout home to 50 churches|The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.
 R|5|'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab|Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.
-R|5|Somalia's national airline is back, but for how long can it stay airborne?|Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.
-W|5|Today: Light showers, 25C / 17C|Tomorrow: Drizzle, 25C / 16C
+W|5|Today: Heavy drizzle, 24C / 16C|Tomorrow: Drizzle, 26C / 16C
 AREA|6|Middle East|Dubai
 R|6|Grotto believed to be birthplace of Jesus gets first makeover for 600 years|Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
 R|6|Hezbollah supporters disrupt Beirut airport access as protests intensify|Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
 R|6|No immediate plan for further military action in Iran, says Trump after Eisenkot meeting|In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
-W|6|Today: Clear and sunny, 23C / 15C|Tomorrow: Clear and sunny, 22C / 16C
+W|6|Today: Clear and sunny, 23C / 17C|Tomorrow: Clear and sunny, 24C / 16C
 AREA|7|India|Delhi
+R|7|Cockroaches, memes and cricket: What got India talking in 2026|Here are some of the memes, personalities and moments that defined the Indian internet this year.
 R|7|The doctor taking on India's healthcare giants to save children|An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.
 R|7|India-Bangladesh tensions simmer as Hasina signals bid to return|The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
-R|7|India bans foreigners from joining anti-government protests|The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.
-W|7|Today: Cloudy, 24C / 14C|Tomorrow: Cloudy, 24C / 16C
+W|7|Today: Cloudy, 24C / 16C|Tomorrow: Thunderstorms, 21C / 16C
 AREA|8|East Asia|Tokyo
-R|8|The doctor taking on India's healthcare giants to save children|An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.
-R|8|Fried chicken, strawberry cake and a date: Christmas, Japanese style|Japan has its version of Christmas - with lights, cake and, often, a date
 R|8|UK renews calls for release of Jimmy Lai following reports he is in hospital|Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
-W|8|Today: Light rain, 7C / 3C|Tomorrow: Cloudy, 7C / 1C
+R|8|Cockroaches, memes and cricket: What got India talking in 2026|Here are some of the memes, personalities and moments that defined the Indian internet this year.
+R|8|The doctor taking on India's healthcare giants to save children|An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.
+W|8|Today: Cloudy, 7C / 1C|Tomorrow: Partly cloudy, 7C / -1C
 AREA|9|Australia & NZ|Sydney
 R|9|'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover|Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
 R|9|Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people|Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.
 R|9|AI firms want Australia to change copyright laws - artists are crying foul|Artists fear the changes could weaken copyright laws, turning the country into "a kind of pariah".
-W|9|Today: Thunderstorms, 20C / 14C|Tomorrow: Showers, 22C / 15C
+W|9|Today: Light showers, 23C / 15C|Tomorrow: Drizzle, 25C / 16C
 FUNNY|Watch: 'Poo Poo Pee Pee House' brings holiday levity to Minneapolis|A Minnesota woman's annual humorous holiday display has earned her home an unusual nickname: "The Poo Poo Pee Pee House."
 FUNNY|NORAD tracks Santa Claus' journey for a 71st year|The North American Aerospace Defense Command, or NORAD, kicked off its 71st annual mission to track Santa Claus' journey across the globe.
-JOKE|Nothing says 'I'm an adult' like getting excited about a new sponge.
-HORO|Aries|Laughter is on the cards - plan something fun for the weekend. Lucky colour: purple.
-HORO|Taurus|Sharing a meal brings everyone closer - a short walk will clear your head. Lucky colour: silver.
-HORO|Gemini|A friendly face brings good news - a cup of hot chocolate helps. Lucky colour: purple.
-HORO|Cancer|An old friend may get in touch - a game night is a winner. Lucky colour: teal.
-HORO|Leo|A creative idea sparks - keep your plans simple. Lucky colour: blue.
-HORO|Virgo|Laughter is on the cards - plan something fun for the weekend. Lucky colour: white.
-HORO|Libra|Your kind words make someone's day - keep your plans simple. Lucky colour: pink.
-HORO|Scorpio|Sharing a meal brings everyone closer - treat yourself to something sweet. Lucky colour: gold.
-HORO|Sagittarius|Take things slowly and enjoy a warm drink - keep your plans simple. Lucky colour: orange.
-HORO|Capricorn|A small surprise is on its way - a short walk will clear your head. Lucky colour: green.
-HORO|Aquarius|An old friend may get in touch - the evening looks especially bright. Lucky colour: silver.
-HORO|Pisces|Patience pays off this week - share it with the people you love. Lucky colour: silver.
-FACT|A teaspoon of honey is the life's work of about twelve bees.
+JOKE|Why do bees have sticky hair? Because they use honeycombs.
+HORO|Aries|Good luck follows a smile today - a short walk will clear your head. Lucky colour: orange.
+HORO|Taurus|Someone notices how helpful you are - share it with the people you love. Lucky colour: teal.
+HORO|Gemini|Your kind words make someone's day - say yes to the invite. Lucky colour: green.
+HORO|Cancer|Your kind words make someone's day - share it with the people you love. Lucky colour: pink.
+HORO|Leo|Someone notices how helpful you are - the evening looks especially bright. Lucky colour: orange.
+HORO|Virgo|A friendly face brings good news - keep your plans simple. Lucky colour: white.
+HORO|Libra|A friendly face brings good news - share it with the people you love. Lucky colour: silver.
+HORO|Scorpio|A friendly face brings good news - a game night is a winner. Lucky colour: orange.
+HORO|Sagittarius|A small surprise is on its way - plan something fun for the weekend. Lucky colour: white.
+HORO|Capricorn|Patience pays off this week - the evening looks especially bright. Lucky colour: silver.
+HORO|Aquarius|A tidy-up leaves you feeling lighter - a short walk will clear your head. Lucky colour: teal.
+HORO|Pisces|A small surprise is on its way - a short walk will clear your head. Lucky colour: orange.
+FACT|Honey never goes off - pots found in ancient Egyptian tombs were still edible.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.
