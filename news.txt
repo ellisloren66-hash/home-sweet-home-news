@@ -1,79 +1,79 @@
-DATE|Tuesday 29 December 2026
-S|1|Small boat arrivals fell in 2026 - what might be behind the drop?|The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
-S|1|Special educational needs reform rollout 'patchy', minister says|Councils say a "chronic short supply" of speech and language therapists could undermine the plans.
-S|1|Harry Potter series reaches 46.8m global viewers, Skydance says|The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
-S|3|Konate on Liverpool exit and wanting to become best in the world|Ibrahima Konate says his Liverpool departure was "not what the fans think" as he aims to become the best centre-back in the world at Real Madrid.
-S|3|England crumble to huge defeat in second Test|England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.
-S|3|The potential striker signings that could save a club's season|BBC Sport looks at some of the strikers who could be available this January.
-S|3|Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points|A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.
-S|4|Samantha Morton says being in The Odyssey 'has changed my life'|"I feel like the cat who's got the cream," says the actress, who's been nominated for a Golden Globe for her role.
-S|4|Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'|Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'
-S|4|Cushendun teenager joins project to save hometown coastline|Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.
+DATE|Wednesday 30 December 2026
+S|1|New UK-funded French task force to target small boat crossings from remote spots|The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
+S|1|Snow and ice warnings for parts of UK as colder weather set to arrive|Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+S|1|Barra faces empty supermarket shelves into the new year as ferries cancelled|Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.
+S|3|England to discuss moving Root and Brook up order|England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
+S|3|'Be careful what you wish for' - Moyes warns Everton fans|Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.
+S|3|Rain denies New Zealand chance of victory against Australia|Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.
+S|3|McIlroy eyes Masters history in 2027 before home Ryder Cup|BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.
+S|4|New Dune film to be released in China despite cancellation of premiere|The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.
+S|4|Harry Potter series reaches 46.8m global viewers, Skydance says|The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
+S|4|How raising cows taught city school kids about their food|How four city school teenagers raised calves and took them to the abattoir
 S|4|VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027|Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
 AREA|0|UK|London
-R|0|Firefighters tackle blaze in derelict hotel|People are urged to avoid the area while the firefighters tackle the blaze.
-R|0|One of the few dogs in the world to wear contact lenses qualifies for Crufts|Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.
-R|0|BBC faces probe over claims £9m cuts could breach Welsh language standards|The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.
-W|0|Today: Cloudy, 11C / 7C|Tomorrow: Drizzle, 11C / 4C
+R|0|Vikings lead thousands in torchlight procession through Edinburgh|Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
+R|0|Doctor banned from consulting female patients without chaperone|Dr Rashed Sleiman Bubakar worked as a speciality doctor in haematology at Dumfries and Galloway Royal Infirmary.
+R|0|Billionaire's staff cottages plans branded 'feudal'|The plans for Chris Rokos' estate are said to be required for staff who "need to be available 24/7".
+W|0|Today: Light rain, 11C / 5C|Tomorrow: Light drizzle, 7C / 4C
 AREA|1|Europe|Paris
 R|1|Pope welcomes Chow Chow puppy Max to Vatican|The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
-R|1|Serbia's student-led movement declares victory in presidential election|Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 R|1|Historic Paris BHV department store closes after 170 years|The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.
-W|1|Today: Light rain, 11C / 9C|Tomorrow: Light rain, 10C / 8C
+R|1|Serbia's student-led movement declares victory in presidential election|Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
+W|1|Today: Light rain, 10C / 8C|Tomorrow: Light showers, 8C / 5C
 AREA|2|USA|New York
+R|2|Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC|Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
+R|2|Cuba backlash at UN meeting puts distance between US and European allies|The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
 R|2|How Canada is turning its cultural hits into a soft power play|From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
-R|2|Trump says he will not sign bill that puts tight limits on AI chip exports|Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
-R|2|Trump says he plans to ban US cash transfers to Somalia|The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
-W|2|Today: Light drizzle, 44F / 37F|Tomorrow: Light drizzle, 40F / 34F
+W|2|Today: Heavy snow, 42F / 32F|Tomorrow: Cloudy, 43F / 31F
 AREA|3|Canada|Toronto
+R|3|Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC|Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
+R|3|Cuba backlash at UN meeting puts distance between US and European allies|The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
 R|3|How Canada is turning its cultural hits into a soft power play|From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
-R|3|Trump says he will not sign bill that puts tight limits on AI chip exports|Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
-R|3|Trump says he plans to ban US cash transfers to Somalia|The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
-W|3|Today: Cloudy, 4C / -1C|Tomorrow: Cloudy, 3C / -1C
+W|3|Today: Cloudy, 4C / -3C|Tomorrow: Cloudy, 3C / -3C
 AREA|4|Latin America|Mexico City
+R|4|Cuba backlash at UN meeting puts distance between US and European allies|The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
 R|4|Trump said Cuba's drones and weapons were a threat - what do analysts believe?|Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
-R|4|Why has the US struck Cuba and what do we know so far?|Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
-R|4|An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?|The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
-W|4|Today: Cloudy, 21C / 8C|Tomorrow: Clear and sunny, 22C / 9C
+R|4|Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC|Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
+W|4|Today: Clear and sunny, 22C / 9C|Tomorrow: Foggy, 23C / 8C
 AREA|5|Africa|Nairobi
 R|5|UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict|UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
-R|5|Trump says he plans to ban US cash transfers to Somalia|The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
+R|5|England crumble to huge defeat in second Test|England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
 R|5|The athlete who made history 11 seconds too late|Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went...
-W|5|Today: Light drizzle, 25C / 15C|Tomorrow: Light drizzle, 27C / 16C
+W|5|Today: Light drizzle, 27C / 14C|Tomorrow: Light drizzle, 28C / 17C
 AREA|6|Middle East|Dubai
 R|6|Beirut flights to resume after street protests stopped air travel|Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.
 R|6|Grotto believed to be birthplace of Jesus gets first makeover for 600 years|Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
-R|6|No immediate plan for further military action in Iran, says Trump after Eisenkot meeting|In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
-W|6|Today: Clear and sunny, 25C / 18C|Tomorrow: Clear and sunny, 24C / 18C
+R|6|BBC appeals to UN against Iran after being called 'military target'|The broadcaster says journalists working for its Persian service and their families face escalating threats.
+W|6|Today: Clear and sunny, 24C / 18C|Tomorrow: Clear and sunny, 25C / 19C
 AREA|7|India|Delhi
+R|7|India's biggest corporate feuds that went public in 2026|Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.
 R|7|Hasina's foiled homecoming tests India's gamble on Bangladesh|Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
 R|7|Indian-administered Kashmir sees heaviest snowfall in a decade|Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.
-R|7|Indian courts have more than 50 million pending cases - can AI help?|Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?
-W|7|Today: Light drizzle, 16C / 8C|Tomorrow: Cloudy, 16C / 6C
+W|7|Today: Cloudy, 16C / 6C|Tomorrow: Cloudy, 17C / 8C
 AREA|8|East Asia|Tokyo
-R|8|Indian-administered Kashmir sees heaviest snowfall in a decade|Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.
-R|8|Singapore becomes first country to charge Megaspeed in Nvidia chip scandal|The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.
-R|8|Indian courts have more than 50 million pending cases - can AI help?|Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?
-W|8|Today: Clear and sunny, 11C / 1C|Tomorrow: Partly cloudy, 9C / 2C
+R|8|South Korea set to end year with no foreign adoptions, for first time in 70 years|Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
+R|8|AI allegations against award-winning Australian writer prompt magazine to remove stories|The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
+R|8|Eleven-year-old becomes Mongolia's top Buddhist leader|The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
+W|8|Today: Partly cloudy, 10C / 2C|Tomorrow: Rain, 9C / 2C
 AREA|9|Australia & NZ|Sydney
+R|9|AI allegations against award-winning Australian writer prompt magazine to remove stories|The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
+R|9|Australian mainland set for first white Christmas in 20 years|Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
 R|9|'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover|Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
-R|9|Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people|Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.
-R|9|AI firms want Australia to change copyright laws - artists are crying foul|Artists fear the changes could weaken copyright laws, turning the country into "a kind of pariah".
-W|9|Today: Drizzle, 35C / 21C|Tomorrow: Heavy drizzle, 22C / 19C
-FUNNY|Watch: Drone operator finds runaway monkey in Missouri|Authorities in Missouri confirmed a runaway monkey was successfully located and safely captured on Christmas Day.
-FUNNY|Letter mailed in 1967 finally arrives at Toronto address|Employees at a bedding store in Toronto were left baffled when a letter mailed in 1967 arrived at the shop earlier this month.
-JOKE|My diet plan: if you can't see the biscuits, they don't count. I've hidden them in my mouth.
-HORO|Aries|Take things slowly and enjoy a warm drink - plan something fun for the weekend. Lucky colour: blue.
-HORO|Taurus|A friendly face brings good news - a short walk will clear your head. Lucky colour: gold.
-HORO|Gemini|Patience pays off this week - music lifts your mood. Lucky colour: white.
-HORO|Cancer|An old friend may get in touch - trust your instincts. Lucky colour: green.
-HORO|Leo|A small surprise is on its way - treat yourself to something sweet. Lucky colour: white.
-HORO|Virgo|Patience pays off this week - listen before you decide. Lucky colour: gold.
-HORO|Libra|Sharing a meal brings everyone closer - trust your instincts. Lucky colour: silver.
-HORO|Scorpio|It's a great day to try something new - a short walk will clear your head. Lucky colour: green.
-HORO|Sagittarius|A friendly face brings good news - plan something fun for the weekend. Lucky colour: orange.
-HORO|Capricorn|Your kind words make someone's day - treat yourself to something sweet. Lucky colour: pink.
-HORO|Aquarius|Patience pays off this week - keep your plans simple. Lucky colour: green.
-HORO|Pisces|Your kind words make someone's day - a game night is a winner. Lucky colour: white.
-FACT|Bananas are berries, but strawberries are not.
+W|9|Today: Light drizzle, 35C / 21C|Tomorrow: Heavy drizzle, 22C / 18C
+FUNNY|Watch: Virginia zoo seeks help naming newborn pygmy hippo|The Metro Richmond Zoo in Virginia is asking the public for help naming its newest arrival: a male pygmy hippo.
+FUNNY|Man collects $300,000 lottery prize 8 years after $1M win|An Ohio man scored a $300,000 prize from a scratch-off lottery ticket just eight years after collecting a $1 million prize from another lottery game.
+JOKE|Why can't a nose be 12 inches long? Because then it would be a foot.
+HORO|Aries|It's a great day to try something new - a cup of hot chocolate helps. Lucky colour: teal.
+HORO|Taurus|Your sense of humour wins the day - keep your plans simple. Lucky colour: orange.
+HORO|Gemini|A friendly face brings good news - listen before you decide. Lucky colour: gold.
+HORO|Cancer|It's a great day to try something new - music lifts your mood. Lucky colour: teal.
+HORO|Leo|Your kind words make someone's day - plan something fun for the weekend. Lucky colour: teal.
+HORO|Virgo|Laughter is on the cards - music lifts your mood. Lucky colour: blue.
+HORO|Libra|A small surprise is on its way - treat yourself to something sweet. Lucky colour: silver.
+HORO|Scorpio|Today is perfect for a cosy catch-up - say yes to the invite. Lucky colour: orange.
+HORO|Sagittarius|A small surprise is on its way - treat yourself to something sweet. Lucky colour: silver.
+HORO|Capricorn|An old friend may get in touch - say yes to the invite. Lucky colour: gold.
+HORO|Aquarius|Take things slowly and enjoy a warm drink - trust your instincts. Lucky colour: gold.
+HORO|Pisces|A small surprise is on its way - a game night is a winner. Lucky colour: orange.
+FACT|The Eiffel Tower grows around 15cm taller on hot summer days.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.
