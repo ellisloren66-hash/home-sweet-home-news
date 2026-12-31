@@ -1,79 +1,79 @@
-DATE|Wednesday 30 December 2026
-S|1|New UK-funded French task force to target small boat crossings from remote spots|The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
-S|1|Snow and ice warnings for parts of UK as colder weather set to arrive|Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
-S|1|Barra faces empty supermarket shelves into the new year as ferries cancelled|Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.
-S|3|England to discuss moving Root and Brook up order|England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.
-S|3|'Be careful what you wish for' - Moyes warns Everton fans|Everton boss David Moyes warns fans to be "careful what you wish for" after they voiced their frustration at the club's recent poor run of form.
-S|3|Rain denies New Zealand chance of victory against Australia|Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.
-S|3|McIlroy eyes Masters history in 2027 before home Ryder Cup|BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.
-S|4|New Dune film to be released in China despite cancellation of premiere|The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.
-S|4|Harry Potter series reaches 46.8m global viewers, Skydance says|The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.
-S|4|How raising cows taught city school kids about their food|How four city school teenagers raised calves and took them to the abattoir
-S|4|VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027|Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.
+DATE|Thursday 31 December 2026
+S|1|Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list|Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
+S|1|New year flu surge possible after Christmas meet-ups, despite fall in cases|Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.
+S|1|UK woman trafficked to Epstein ranch, New Mexico investigation alleges|The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.
+S|3|Man Utd have clicked under Pochettino - Mainoo|It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally "clicked".
+S|3|Tribe could have lost some sight in right eye without Christmas operation|England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.
+S|3|A sliding-doors moment - so will the real Liverpool now stand up?|Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.
+S|3|Maguire penalty award at Arsenal was incorrect - panel|Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.
+S|4|Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list|Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
+S|4|Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players|The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.
+S|4|Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK|Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.
+S|4|Trump signs legislation to ban Chinese cars from US market|The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 AREA|0|UK|London
-R|0|Vikings lead thousands in torchlight procession through Edinburgh|Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a "river of fire" through the city.
-R|0|Doctor banned from consulting female patients without chaperone|Dr Rashed Sleiman Bubakar worked as a speciality doctor in haematology at Dumfries and Galloway Royal Infirmary.
-R|0|Billionaire's staff cottages plans branded 'feudal'|The plans for Chris Rokos' estate are said to be required for staff who "need to be available 24/7".
-W|0|Today: Light rain, 11C / 5C|Tomorrow: Light drizzle, 7C / 4C
+R|0|England's record-breaking coastal path facing rerouting in battle with sea|The world's longest managed coastal path is having to be moved inland because of the forces of nature.
+R|0|Household energy bills forecast to fall in spring - but by just 1%|Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.
+R|0|'Sabotage' ruled out after HMS Glasgow warship flooded|'Hostile activity' ruled out after HMS Glasgow warship flooded
+W|0|Today: Light drizzle, 7C / 4C|Tomorrow: Rain, 5C / 2C
 AREA|1|Europe|Paris
+R|1|Boss of Gucci owner apologises after saying they 'milk' big spenders like cows|Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
+R|1|New UK-funded French task force to target small boat crossings from remote spots|The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
 R|1|Pope welcomes Chow Chow puppy Max to Vatican|The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
-R|1|Historic Paris BHV department store closes after 170 years|The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.
-R|1|Serbia's student-led movement declares victory in presidential election|Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
-W|1|Today: Light rain, 10C / 8C|Tomorrow: Light showers, 8C / 5C
+W|1|Today: Light showers, 9C / 5C|Tomorrow: Showers, 11C / 4C
 AREA|2|USA|New York
-R|2|Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC|Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
-R|2|Cuba backlash at UN meeting puts distance between US and European allies|The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
-R|2|How Canada is turning its cultural hits into a soft power play|From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
-W|2|Today: Heavy snow, 42F / 32F|Tomorrow: Cloudy, 43F / 31F
+R|2|California's Rose Parade postponed for first time ever over relentless storm|It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
+R|2|Snapchat owner agrees to pay up to $500m in US child safety settlement|The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+R|2|Watch: Two fighter jets catch fire after collision at Arizona airport tarmac|Both pilots ejected the Taiwan-owned F-16 military planes without injuries but are undergoing further medical evaluation.
+W|2|Today: Cloudy, 44F / 30F|Tomorrow: Cloudy, 43F / 31F
 AREA|3|Canada|Toronto
-R|3|Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC|Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
-R|3|Cuba backlash at UN meeting puts distance between US and European allies|The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
-R|3|How Canada is turning its cultural hits into a soft power play|From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
-W|3|Today: Cloudy, 4C / -3C|Tomorrow: Cloudy, 3C / -3C
+R|3|California's Rose Parade postponed for first time ever over relentless storm|It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.
+R|3|Snapchat owner agrees to pay up to $500m in US child safety settlement|The firm said it would introduce features such as daily screen-time limits to teens in some US states.
+R|3|Watch: Two fighter jets catch fire after collision at Arizona airport tarmac|Both pilots ejected the Taiwan-owned F-16 military planes without injuries but are undergoing further medical evaluation.
+W|3|Today: Cloudy, 4C / -4C|Tomorrow: Snow, 3C / -1C
 AREA|4|Latin America|Mexico City
 R|4|Cuba backlash at UN meeting puts distance between US and European allies|The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
 R|4|Trump said Cuba's drones and weapons were a threat - what do analysts believe?|Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 R|4|Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC|Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
-W|4|Today: Clear and sunny, 22C / 9C|Tomorrow: Foggy, 23C / 8C
+W|4|Today: Mostly sunny, 23C / 8C|Tomorrow: Clear and sunny, 24C / 8C
 AREA|5|Africa|Nairobi
-R|5|UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict|UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.
-R|5|England crumble to huge defeat in second Test|England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.
-R|5|The athlete who made history 11 seconds too late|Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went...
-W|5|Today: Light drizzle, 27C / 14C|Tomorrow: Light drizzle, 28C / 17C
+R|5|How a South African teenager ended up playing with England's 1966 winners|Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.
+R|5|Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes|How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?
+R|5|Love Is Blind South Africa fuels debate over paying bride prices|While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.
+W|5|Today: Light drizzle, 28C / 17C|Tomorrow: Light showers, 28C / 17C
 AREA|6|Middle East|Dubai
 R|6|Beirut flights to resume after street protests stopped air travel|Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.
 R|6|Grotto believed to be birthplace of Jesus gets first makeover for 600 years|Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
 R|6|BBC appeals to UN against Iran after being called 'military target'|The broadcaster says journalists working for its Persian service and their families face escalating threats.
-W|6|Today: Clear and sunny, 24C / 18C|Tomorrow: Clear and sunny, 25C / 19C
+W|6|Today: Clear and sunny, 26C / 20C|Tomorrow: Clear and sunny, 22C / 20C
 AREA|7|India|Delhi
+R|7|The 'quiet' Indian films that made a mark in 2026|Indian cinema saw many smaller films win over audiences in unexpected ways this year.
 R|7|India's biggest corporate feuds that went public in 2026|Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.
 R|7|Hasina's foiled homecoming tests India's gamble on Bangladesh|Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
-R|7|Indian-administered Kashmir sees heaviest snowfall in a decade|Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.
-W|7|Today: Cloudy, 16C / 6C|Tomorrow: Cloudy, 17C / 8C
+W|7|Today: Cloudy, 17C / 8C|Tomorrow: Cloudy, 19C / 8C
 AREA|8|East Asia|Tokyo
+R|8|Islamabad tries to go 'cashless' as Pakistan faces digital payment issues|This comes even as banks and digital payment providers report service disruptions.
+R|8|New Dune film to be released in China despite cancellation of premiere|The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.
 R|8|South Korea set to end year with no foreign adoptions, for first time in 70 years|Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.
-R|8|AI allegations against award-winning Australian writer prompt magazine to remove stories|The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
-R|8|Eleven-year-old becomes Mongolia's top Buddhist leader|The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.
-W|8|Today: Partly cloudy, 10C / 2C|Tomorrow: Rain, 9C / 2C
+W|8|Today: Drizzle, 8C / 2C|Tomorrow: Partly cloudy, 14C / 1C
 AREA|9|Australia & NZ|Sydney
+R|9|'We'll see if I come back' - Smith debates future|Former Australia captain Steve Smith says "we'll see if I come back" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series...
 R|9|AI allegations against award-winning Australian writer prompt magazine to remove stories|The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
 R|9|Australian mainland set for first white Christmas in 20 years|Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
-R|9|'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover|Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
-W|9|Today: Light drizzle, 35C / 21C|Tomorrow: Heavy drizzle, 22C / 18C
-FUNNY|Watch: Virginia zoo seeks help naming newborn pygmy hippo|The Metro Richmond Zoo in Virginia is asking the public for help naming its newest arrival: a male pygmy hippo.
-FUNNY|Man collects $300,000 lottery prize 8 years after $1M win|An Ohio man scored a $300,000 prize from a scratch-off lottery ticket just eight years after collecting a $1 million prize from another lottery game.
-JOKE|Why can't a nose be 12 inches long? Because then it would be a foot.
-HORO|Aries|It's a great day to try something new - a cup of hot chocolate helps. Lucky colour: teal.
-HORO|Taurus|Your sense of humour wins the day - keep your plans simple. Lucky colour: orange.
-HORO|Gemini|A friendly face brings good news - listen before you decide. Lucky colour: gold.
-HORO|Cancer|It's a great day to try something new - music lifts your mood. Lucky colour: teal.
-HORO|Leo|Your kind words make someone's day - plan something fun for the weekend. Lucky colour: teal.
-HORO|Virgo|Laughter is on the cards - music lifts your mood. Lucky colour: blue.
-HORO|Libra|A small surprise is on its way - treat yourself to something sweet. Lucky colour: silver.
-HORO|Scorpio|Today is perfect for a cosy catch-up - say yes to the invite. Lucky colour: orange.
-HORO|Sagittarius|A small surprise is on its way - treat yourself to something sweet. Lucky colour: silver.
-HORO|Capricorn|An old friend may get in touch - say yes to the invite. Lucky colour: gold.
-HORO|Aquarius|Take things slowly and enjoy a warm drink - trust your instincts. Lucky colour: gold.
-HORO|Pisces|A small surprise is on its way - a game night is a winner. Lucky colour: orange.
-FACT|The Eiffel Tower grows around 15cm taller on hot summer days.
+W|9|Today: Drizzle, 21C / 15C|Tomorrow: Light drizzle, 23C / 16C
+FUNNY|2026's 'most memorable' power outages include 'ghost' tangled in lines|A British Columbia utility company revealed the seven "most memorable" power outages of the year, including a supernatural "pole-tergeist."
+FUNNY|Coffee craving leads Maryland man to $1M lottery prize|A Maryland man credited a craving for coffee with earning him a $1 million prize from a scratch-off lottery ticket.
+JOKE|I'm on a seafood diet. I see food and I eat it.
+HORO|Aries|Laughter is on the cards - plan something fun for the weekend. Lucky colour: white.
+HORO|Taurus|Take things slowly and enjoy a warm drink - a short walk will clear your head. Lucky colour: purple.
+HORO|Gemini|A friendly face brings good news - the evening looks especially bright. Lucky colour: purple.
+HORO|Cancer|A creative idea sparks - the evening looks especially bright. Lucky colour: teal.
+HORO|Leo|Good luck follows a smile today - treat yourself to something sweet. Lucky colour: green.
+HORO|Virgo|A quiet moment brings a big idea - keep your plans simple. Lucky colour: green.
+HORO|Libra|A friendly face brings good news - a game night is a winner. Lucky colour: teal.
+HORO|Scorpio|A friendly face brings good news - plan something fun for the weekend. Lucky colour: teal.
+HORO|Sagittarius|Good luck follows a smile today - a cup of hot chocolate helps. Lucky colour: red.
+HORO|Capricorn|Today is perfect for a cosy catch-up - trust your instincts. Lucky colour: pink.
+HORO|Aquarius|A tidy-up leaves you feeling lighter - plan something fun for the weekend. Lucky colour: gold.
+HORO|Pisces|Take things slowly and enjoy a warm drink - treat yourself to something sweet. Lucky colour: gold.
+FACT|Sea otters hold hands while they sleep so they don't drift apart.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.
