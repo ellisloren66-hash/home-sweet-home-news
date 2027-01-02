@@ -1,79 +1,79 @@
-DATE|Friday 1 January 2027
-S|1|Energy bills rise for millions as price cap jumps by 26%|Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.
-S|1|Watch: Fireworks, drones and bell tolling at new year celebrations across the world|Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
-S|1|Lifelong smoking ban for under-18s starts in UK|Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
-S|3|Cheltenham's New Year's Day meet abandoned after rain and snow|Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.
-S|3|Patterson-White can handle decider - Atkinson|Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.
-S|3|We discussed following legends - Maresca on Moyes chat|Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is "very...
-S|3|Will 2027 finally see a new name on the Rugby World Cup?|Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new...
-S|4|Poker player, pilot and part-time wrestler among new Traitors contestants|The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.
-S|4|Actor sues over Grand Theft Auto 6 character's resemblance to him|George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
-S|4|News of Kashmir avalanche did not reach outside world for days, locals tell BBC|Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.
+DATE|Saturday 2 January 2027
+S|1|New snow and ice warnings issued as cold weather continues to grip UK|Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.
+S|1|Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?|The opener of the latest series has attracted positive reviews from critics.
+S|1|Littler to face Humphries in titanic semi-final tie|Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
+S|3|'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach|Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.
+S|3|The sidearm men - meet England's secret weapons|How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.
+S|3|'He is encouraged to ask to leave' - the disruption when clubs target your star player|Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.
+S|3|Moyes 'knows Everton DNA' - but can he stop their slump?|Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?
+S|4|Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup|The performance has stirred controversy because Myanmar's government has been largely shunned for years.
+S|4|Lana Del Rey reveals release date for two new albums|The US star has also shared the tracklists on what will be her first studio albums since 2023.
+S|4|Storm Eric brings snow and ice for parts of the UK|Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.
 S|4|Trump signs legislation to ban Chinese cars from US market|The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 AREA|0|UK|London
-R|0|'Christmas ruined' after woman's car locked in car park|A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.
-R|0|Stop young people being 'left behind', archbishop says in new year speech|Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.
-R|0|A lost industry and passion knitted together on an island|Ulster University students are helping to showcase Rathlin wool as "agricultural waste" from the island is used in their work.
-W|0|Today: Rain, 5C / 2C|Tomorrow: Cloudy, 6C / 2C
+R|0|Watch: New Year's Day snow brings people and pets outside|Storm Eric is ushering in snow, ice and strong winds into parts of the UK.
+R|0|Watch: Are Boxing Day sales as popular as they used to be?|BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.
+R|0|Watch: Beaches covered by thousands of seals in pupping season|More than 4,000 have been counted on one part of the Norfolk coast since September.
+W|0|Today: Cloudy, 4C / 1C|Tomorrow: Heavy drizzle, 4C / -1C
 AREA|1|Europe|Paris
 R|1|Boss of Gucci owner apologises after saying they 'milk' big spenders like cows|Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
 R|1|New UK-funded French task force to target small boat crossings from remote spots|The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
 R|1|Pope welcomes Chow Chow puppy Max to Vatican|The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
-W|1|Today: Light showers, 11C / 5C|Tomorrow: Cloudy, 7C / 3C
+W|1|Today: Cloudy, 7C / 2C|Tomorrow: Cloudy, 6C / 2C
 AREA|2|USA|New York
-R|2|Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country|President Trump says he expects Castro family "would be leaving" Cuba and "all options" remain on the table.
-R|2|Board approves Trump's plan to remake DC park into pro-level golf course|Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.
-R|2|Watch: Rose Parade volunteers react to historic postponement due to weather|Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its...
-W|2|Today: Clear and sunny, 42F / 29F|Tomorrow: Cloudy, 40F / 30F
+R|2|Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country|President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.
+R|2|Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles|Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.
+R|2|Truck explosion in New York City injures eight people|The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
+W|2|Today: Light snow, 39F / 30F|Tomorrow: Clear and sunny, 36F / 29F
 AREA|3|Canada|Toronto
-R|3|Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country|President Trump says he expects Castro family "would be leaving" Cuba and "all options" remain on the table.
-R|3|Board approves Trump's plan to remake DC park into pro-level golf course|Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.
-R|3|Watch: Rose Parade volunteers react to historic postponement due to weather|Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its...
-W|3|Today: Snow, 4C / 0C|Tomorrow: Cloudy, 2C / -1C
+R|3|Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country|President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.
+R|3|Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles|Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.
+R|3|Truck explosion in New York City injures eight people|The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
+W|3|Today: Light snow, 2C / -1C|Tomorrow: Cloudy, 0C / -2C
 AREA|4|Latin America|Mexico City
-R|4|Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country|President Trump says he expects Castro family "would be leaving" Cuba and "all options" remain on the table.
 R|4|Cuba backlash at UN meeting puts distance between US and European allies|The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
 R|4|Trump said Cuba's drones and weapons were a threat - what do analysts believe?|Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
-W|4|Today: Clear and sunny, 24C / 8C|Tomorrow: Mostly sunny, 24C / 9C
+R|4|Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC|Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.
+W|4|Today: Partly cloudy, 24C / 9C|Tomorrow: Partly cloudy, 24C / 8C
 AREA|5|Africa|Nairobi
 R|5|Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes|How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?
 R|5|Love Is Blind South Africa fuels debate over paying bride prices|While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.
 R|5|The Nairobi roundabout home to 50 churches|The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.
-W|5|Today: Light drizzle, 30C / 17C|Tomorrow: Light showers, 26C / 17C
+W|5|Today: Light showers, 27C / 18C|Tomorrow: Light showers, 23C / 17C
 AREA|6|Middle East|Dubai
 R|6|Beirut flights to resume after street protests stopped air travel|Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.
 R|6|Grotto believed to be birthplace of Jesus gets first makeover for 600 years|Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
 R|6|BBC appeals to UN against Iran after being called 'military target'|The broadcaster says journalists working for its Persian service and their families face escalating threats.
-W|6|Today: Clear and sunny, 23C / 20C|Tomorrow: Clear and sunny, 21C / 20C
+W|6|Today: Clear and sunny, 21C / 20C|Tomorrow: Clear and sunny, 23C / 15C
 AREA|7|India|Delhi
+R|7|Kashmir's locals become lifeline for tourists stranded in snowfall|Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.
+R|7|Kashmir villagers tell BBC they dug for avalanche survivors for days|Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
 R|7|The 'quiet' Indian films that made a mark in 2026|Indian cinema saw many smaller films win over audiences in unexpected ways this year.
-R|7|India's biggest corporate feuds that went public in 2026|Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.
-R|7|Hasina's foiled homecoming tests India's gamble on Bangladesh|Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
-W|7|Today: Cloudy, 19C / 8C|Tomorrow: Cloudy, 18C / 9C
+W|7|Today: Cloudy, 19C / 10C|Tomorrow: Cloudy, 22C / 12C
 AREA|8|East Asia|Tokyo
-R|8|Why has the US banned Chinese cars?|Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?
+R|8|Kashmir's locals become lifeline for tourists stranded in snowfall|Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.
+R|8|Kashmir villagers tell BBC they dug for avalanche survivors for days|Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
 R|8|Islamabad tries to go 'cashless' as Pakistan faces digital payment issues|This comes even as banks and digital payment providers report service disruptions.
-R|8|New Dune film to be released in China despite cancellation of premiere|The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.
-W|8|Today: Light drizzle, 14C / 1C|Tomorrow: Clear and sunny, 9C / 0C
+W|8|Today: Clear and sunny, 10C / -1C|Tomorrow: Clear and sunny, 8C / 0C
 AREA|9|Australia & NZ|Sydney
 R|9|'We'll see if I come back' - Smith debates future|Former Australia captain Steve Smith says "we'll see if I come back" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series...
 R|9|AI allegations against award-winning Australian writer prompt magazine to remove stories|The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.
 R|9|Australian mainland set for first white Christmas in 20 years|Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
-W|9|Today: Cloudy, 23C / 16C|Tomorrow: Mostly sunny, 27C / 17C
+W|9|Today: Cloudy, 24C / 16C|Tomorrow: Mostly sunny, 27C / 17C
 FUNNY|Watch: Family finds large python hiding behind toilet paper|An Australian reptile wrangler captured video of an unusual early morning call involving a python that found its way into a family's bathroom.
 FUNNY|Woman wins $100,000 lottery prize from holiday gift exchange|A Vermont woman visiting Massachusetts for the holidays wound up winning $100,000 from a scratch-off lottery ticket she received as a gift.
-JOKE|I told my wife she was drawing her eyebrows too high. She looked surprised.
-HORO|Aries|A friendly face brings good news - music lifts your mood. Lucky colour: pink.
-HORO|Taurus|It's a great day to try something new - the evening looks especially bright. Lucky colour: gold.
-HORO|Gemini|Someone notices how helpful you are - keep your plans simple. Lucky colour: white.
-HORO|Cancer|Your kind words make someone's day - listen before you decide. Lucky colour: orange.
-HORO|Leo|It's a great day to try something new - share it with the people you love. Lucky colour: pink.
-HORO|Virgo|Your kind words make someone's day - say yes to the invite. Lucky colour: blue.
-HORO|Libra|Take things slowly and enjoy a warm drink - a short walk will clear your head. Lucky colour: green.
-HORO|Scorpio|A tidy-up leaves you feeling lighter - keep your plans simple. Lucky colour: blue.
-HORO|Sagittarius|A tidy-up leaves you feeling lighter - the evening looks especially bright. Lucky colour: purple.
-HORO|Capricorn|An old friend may get in touch - listen before you decide. Lucky colour: green.
-HORO|Aquarius|It's a great day to try something new - a cup of hot chocolate helps. Lucky colour: purple.
-HORO|Pisces|Sharing a meal brings everyone closer - plan something fun for the weekend. Lucky colour: pink.
-FACT|A group of flamingos is called a flamboyance.
+JOKE|What do you call a snowman with a six-pack? An abdominal snowman.
+HORO|Aries|A tidy-up leaves you feeling lighter - treat yourself to something sweet. Lucky colour: white.
+HORO|Taurus|A creative idea sparks - the evening looks especially bright. Lucky colour: red.
+HORO|Gemini|Take things slowly and enjoy a warm drink - trust your instincts. Lucky colour: teal.
+HORO|Cancer|A creative idea sparks - trust your instincts. Lucky colour: silver.
+HORO|Leo|A creative idea sparks - a game night is a winner. Lucky colour: blue.
+HORO|Virgo|Good luck follows a smile today - plan something fun for the weekend. Lucky colour: pink.
+HORO|Libra|A small surprise is on its way - keep your plans simple. Lucky colour: blue.
+HORO|Scorpio|A small surprise is on its way - a game night is a winner. Lucky colour: white.
+HORO|Sagittarius|A friendly face brings good news - a game night is a winner. Lucky colour: blue.
+HORO|Capricorn|Good luck follows a smile today - trust your instincts. Lucky colour: teal.
+HORO|Aquarius|Good luck follows a smile today - say yes to the invite. Lucky colour: blue.
+HORO|Pisces|Patience pays off this week - music lifts your mood. Lucky colour: orange.
+FACT|Octopuses have three hearts.
 CREDIT|Headlines from BBC News. Weather from Open-Meteo.
